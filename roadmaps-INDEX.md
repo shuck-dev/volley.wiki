@@ -1,6 +1,6 @@
 # Roadmaps
 
-Discipline-specific roadmaps. Each covers one discipline's slice of the [main roadmap](../roadmap).
+Discipline-specific roadmaps. Each covers one discipline's slice of the [main roadmap](..-roadmap).
 
 | Discipline | Doc |
 |---|---|
