@@ -35,4 +35,3 @@ The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 | 17 | [Partner AI](01-prototype-17-partner-ai) |
 | 18 | [Partner Upgrade Strategy](01-prototype-18-partner-upgrade-strategy) |
 | 19 | [Minified Paddle](01-prototype-19-minified-paddle) |
-| 20 | [HUD Scaling](01-prototype-20-hud-scaling) |
