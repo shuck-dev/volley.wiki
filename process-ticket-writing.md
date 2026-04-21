@@ -30,13 +30,13 @@ Applies to every ticket, every discipline.
 
 **Acceptance criteria are testable observations.** Each line is something a reviewer can check by looking at the game, the asset, or the player's behaviour. Avoid method names, file paths, and references to current code. Someone picking up the ticket a month later, or a contributor who has never opened the project, should still be able to tell when it is done.
 
-**Link the context a stranger needs.** Link the design doc, the [art bible](https://github.com/J-Melon/volley-vendetta/blob/main/designs/art/bible.md), the parent artifact, the bug's originating feature. Do not say "see the kit design"; paste an absolute GitHub URL like `https://github.com/J-Melon/volley-vendetta/blob/main/designs/01-prototype/08-kit.md`. Absolute URLs survive both Linear and GitHub; repo-relative paths only resolve on GitHub and break when the ticket mirrors across.
+**Link the context a stranger needs.** Link the design doc, the [art bible](https://github.com/shuck-dev/volley/blob/main/designs/art/bible.md), the parent artifact, the bug's originating feature. Do not say "see the kit design"; paste an absolute GitHub URL like `https://github.com/shuck-dev/volley/blob/main/designs/01-prototype/08-kit.md`. Absolute URLs survive both Linear and GitHub; repo-relative paths only resolve on GitHub and break when the ticket mirrors across.
 
 **Name the scope boundary.** A good ticket says what is in and what is out. "Walk-off, equip pose, walk-on. Not in scope: the drag-and-drop tech (#141), the character concepts (#95)." Scope boundaries protect a new contributor from accidentally expanding the work and from cutting too deep. Use `#N` GitHub issue references when cross-linking tickets; GitHub renders them as links, and Linear's GitHub integration resolves them when the ticket mirrors.
 
 **Leave room for conversation, but publish the conversation.** Borrowed from Ron Jeffries' Three Cs (card, conversation, confirmation): the ticket is a promise of a conversation. For a contributor, the conversation has to happen in the ticket thread or the linked design doc; verbal context does not reach them. Over-specifying still kills iteration, so leave room, and document decisions in comments as they happen.
 
-**Titles are short and punchy.** Symptoms, qualifiers, and context belong in the body. "Timeout and Equip" reads better than "Implement the timeout system so the main character can equip items".
+**Titles are short and punchy.** Aim for 50 characters or fewer. Symptoms, qualifiers, file paths, and context belong in the body. "Timeout and Equip" reads better than "Implement the timeout system so the main character can equip items".
 
 **INVEST as a sanity check.** Independent, Negotiable, Valuable, Estimable, Small, Testable (Bill Wake, 2003). Use it to spot tickets that should be split, merged, or rewritten. Independence matters extra for open-source: a contributor should be able to ship the ticket without a long chain of dependencies pulling them into unrelated systems.
 
@@ -105,7 +105,7 @@ Labels: `spike`, `feature`, `bug`.
 
 Labels: `study`, `asset`, `revision`.
 
-The discipline-level reference is the [art bible](https://github.com/J-Melon/volley-vendetta/blob/main/designs/art/bible.md): a living document of silhouette rules, palette, line, mood, era, faction. Tickets lean on the bible rather than repeating it. Chris Solarski (*Drawing Basics and Video Game Art*, 2012) and Riot's public art team posts set the pattern.
+The discipline-level reference is the [art bible](https://github.com/shuck-dev/volley/blob/main/designs/art/bible.md): a living document of silhouette rules, palette, line, mood, era, faction. Tickets lean on the bible rather than repeating it. Chris Solarski (*Drawing Basics and Video Game Art*, 2012) and Riot's public art team posts set the pattern.
 
 **Study** (explore). Concept work. Carries: function in world, silhouette and read at distance, mood words, reference board, constraints (palette band, era, faction). "Done" is when the study answers the direction question the art director asked, per Samwise Didier (Blizzard, GDC) and Jaime Jones (Bungie, GDC 2018). Polish is not the point; coverage of options is.
 
@@ -294,6 +294,10 @@ Internal to Shuck. Covers cycles, estimates, priority, and typed relationships t
 **Blocks, not relatedTo.** Regressions block their feature ticket. Foundation tickets (style guides, pipelines, specs, spikes) block the asset, integration, and implementation work that depends on them. A ticket linked only with relatedTo rarely affects scheduling.
 
 **Confirm before filing.** Draft the ticket, list candidates, wait for approval before creating in Linear. Don't file proactively to close perceived gaps; only file when the cycle needs the work.
+
+**Projects are the layer above tickets.** Naming, sizing, splitting, and ordering of Linear projects live in [`project-management.md`](process-project-management).
+
+**Use Linear's native relations and links.** Wire design-doc URLs as Linear Link attachments (`links` field on the issue). Wire dependent-ticket relationships as `blocks` / `blockedBy`. Wire informational references to other tickets as `relatedTo`. Do not duplicate any of those as a markdown "References:" block in the description. The description is the spec; the relations panel and link attachments carry the pointers.
 
 ---
 

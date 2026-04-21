@@ -98,21 +98,36 @@ Use `./new-branch.sh SH-N` to create a branch from a Linear ticket; it reads the
 
 Separate from intent labels, a small set of GitHub labels are applied automatically to **pull requests** by the CI and review tooling. They describe the PR's state at a glance in the repo's PR list.
 
-### Review state
+### AI review state
 
-- **`pre-checked`**: specialist reviewers from `.claude/agents/` passed the PR with no judgment items. Safe to promote to human review.
-- **`action-required`**: at least one specialist reviewer posted a line-anchored judgment comment. The PR needs a response or change before merging.
+- **`zaphod-approved`**: specialist reviewers from `.claude/agents/` passed the PR with no outstanding comments.
+- **`zaphod-blocked`**: at least one specialist reviewer left a line-anchored review comment. Blocks merge until resolved. Removed automatically once every review thread on the PR is marked Resolved.
 
-Applied by the orchestrator after `gh pr create` per the step 4 flow in `ai/PARALLEL.md`.
+Applied by the orchestrator after `gh pr create` per the step 4 flow in `ai/PARALLEL.md`. These reflect AI reviewer output only; `zaphod-approved` is an advisory signal, not a merge decision.
+
+> **About the name.** "Zaphod" is the pan-galactic president from *The Hitchhiker's Guide to the Galaxy*: a two-headed alien whose extra head was added "to do all the lying, swearing and lounging about." The repo's AI reviewer is a chorus of specialists from `.claude/agents/`, so labelling their collective output under one figure with multiple heads fits. The leading `z` is also a sort hack: GitHub's label picker uses the Unicode Collation Algorithm, which treats most punctuation and emoji as primary-ignorable, so the only reliable way to push a label to the bottom of the picker is a text prefix that sorts late alphabetically. `z*` does that; `zaphod-*` happens to do that AND name the labels.
+
+### Human review state
+
+- **`approved-human`**: Josh has reviewed and signed off. Required for merge.
+
+### Merge gate
+
+Two required status checks drive the merge gate:
+
+- **`Human Approved`**: succeeds only when the `approved-human` label is present.
+- **`AI Review Passed`**: succeeds only when the `zaphod-blocked` label is absent.
+
+Both must pass before auto-merge fires. The checks are posted by `.github/workflows/approval-gate.yml` on label events.
 
 ### Merge state
 
-- **`has-conflicts`**: the auto-update workflow (`.github/workflows/auto-update-prs.yml`) tried to merge `main` into this branch and failed. Someone needs to resolve the conflict manually. Removed automatically on the next successful update.
+- **`has-conflicts`**: applied manually when a branch needs to merge `main` in but conflicts block the merge. Remove once the conflict is resolved. Previously applied by the auto-update sweep workflow; that workflow is gone now that GitHub's native merge queue handles pre-merge rebasing on `main`.
 
 ### Dependency updates
 
-- **`dependencies`**: the PR updates a third-party package. Applied by Dependabot.
-- **`github-actions`**: the dependency is a GitHub Action.
-- **`python`**: the dependency is a Python package from `requirements-dev.txt`.
+- **`zaphod-dep`**: the PR updates a third-party package. Applied by Dependabot.
+- **`zaphod-dep-action`**: the dependency is a GitHub Action.
+- **`zaphod-dep-pip`**: the dependency is a Python package from `requirements-dev.txt`.
 
-Pinned in `.github/dependabot.yml` per ecosystem.
+Pinned in `.github/dependabot.yml` per ecosystem. The `zaphod-` prefix groups every bot-applied label together at the bottom of the picker — Dependabot is treated as another head of the same Zaphod that handles AI review.
