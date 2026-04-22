@@ -32,6 +32,7 @@ The design thinking behind Volley!, organised by subject. Each folder has its ow
 |---|---|
 | [Ticket Writing](process-ticket-writing) | How we write Linear and GitHub issues |
 | [Labels](process-labels) | The label taxonomy and what each label means |
+| [Swarm Architecture](process-swarm-architecture) | How the parallel agent system is shaped and why |
 
 ## Research
 
