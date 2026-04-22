@@ -23,6 +23,7 @@ The design thinking behind Volley!, organised by subject. Each folder has its ow
 | Folder | Description |
 |---|---|
 | [art/](art-INDEX) | The art bible, direction, style workshop, and inspirations |
+| [platform/](platform-threaded-web-export) | Platform and distribution decisions (web export, hosting) |
 | [roadmaps/](roadmaps-INDEX) | Discipline-specific roadmap breakdowns |
 
 ## Process
