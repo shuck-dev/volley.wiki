@@ -7,15 +7,15 @@ The design thinking behind Volley!, organised by subject. Each folder has its ow
 | Doc | Description |
 |---|---|
 | [North Star](north-star) | What the game is, who it's for, and why it matters |
-| [Roadmap](roadmap) | The main roadmap across all phases |
+| [Roadmap](roadmap) | The five phases at a glance |
 
 ## By phase
 
 | Phase | Folder | Description |
 |---|---|---|
 | Prototype | [01-prototype/](01-Prototype) | Public demo on itch.io |
-| Alpha | [02-alpha/](02-Alpha) | Pre-break content-complete |
-| Beta | [03-beta/](03-Beta) | Full game structure, all phases playable |
+| Alpha | [02-alpha/](02-Alpha) | Construction era content-complete, the break designed |
+| Beta | [03-beta/](03-Beta) | Reconstruction and both endings playable |
 | Content Updates | [04-content/](04-Content) | Supplementary content |
 
 ## By discipline
@@ -24,7 +24,6 @@ The design thinking behind Volley!, organised by subject. Each folder has its ow
 |---|---|
 | [art/](Art) | The art bible, direction, style workshop, and inspirations |
 | [platform/](platform-threaded-web-export) | Platform and distribution decisions (web export, hosting) |
-| [roadmaps/](Roadmaps) | Discipline-specific roadmap breakdowns |
 
 ## Process
 
