@@ -1,5 +1,3 @@
-# Beta
-
 Full game structure, all phases working. The break, prestige, post-break, and peace.
 
 | # | Doc |

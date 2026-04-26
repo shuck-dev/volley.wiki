@@ -1,5 +1,3 @@
-# Minified Paddle
-
 ## Goal
 
 Define the paddle size range: a starting size that feels generous, a minimum size that feels punishing, and a visual change when the paddle hits its smallest form.

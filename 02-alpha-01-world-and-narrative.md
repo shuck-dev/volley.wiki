@@ -1,5 +1,3 @@
-# World and Narrative
-
 The world building and emotional core of Volley!. Who these people are, what happened, and what the game is really about.
 
 ---

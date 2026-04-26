@@ -1,5 +1,3 @@
-# Alpha
-
 Pre-break content-complete. Writing, art, full roster, full item set, audio, milestones, balance.
 
 | # | Doc |

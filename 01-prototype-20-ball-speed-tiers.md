@@ -1,5 +1,3 @@
-# Ball Speed Tiers and Physics Ceiling
-
 Spike SH-88. Defines a world max ball speed the 2D physics can reliably handle, the tier math on top of it, and how ball-speed items interact with the tier stack instead of raising a single linear cap.
 
 Companion design doc: [20a Ball Speed Tier Progression](01-prototype-20a-ball-speed-tier-progression) covers the narrative framing and the reward ladder that sits on top of this ceiling.

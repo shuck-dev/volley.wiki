@@ -1,5 +1,3 @@
-# Angle 8 — Accessibility, Inclusivity, and Compounding Audience Advantage
-
 Reportorial notes. Direct quotes verbatim where possible. Primary sources favored. Honest about limits.
 
 ## 1. Celeste — Assist Mode and Madeline-as-trans

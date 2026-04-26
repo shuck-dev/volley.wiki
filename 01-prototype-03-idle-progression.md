@@ -1,5 +1,3 @@
-# Progression System
-
 ## Goal
 Build the framework for persistent progression: earn FP from volleys, spend it on items that make the paddle better, and save/load across sessions. This is the economic backbone everything else plugs into.
 

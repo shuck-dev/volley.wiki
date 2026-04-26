@@ -1,5 +1,3 @@
-# Prototype
-
 The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 
 | # | Doc |

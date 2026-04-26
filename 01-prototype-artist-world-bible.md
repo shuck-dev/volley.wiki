@@ -1,5 +1,3 @@
-# Volley! World Bible
-
 A companion to `artist-brief.md`. The brief is the deal. This is the world.
 
 The bible holds the world's tone, visual texture, emotional shape, and the canon needed to render any moment in it with the right weight. The protagonist's interior life lives in `designs/characters/protagonist.md`; the structural spine lives across `designs/concept/`; audio direction lives in SH-281; engine pragmatics live in `artist-tech-context.md`.

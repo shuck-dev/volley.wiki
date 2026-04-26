@@ -1,5 +1,3 @@
-# The Venue
-
 The venue is the single scene the player lives in. The court (play area), the friend's shop, the tinkerer's workshop, the ball rack, the gear rack, the shipment mat, and any unlocked characters all live in `venue.tscn`. The camera moves within the scene to focus each interaction.
 
 Other 08 docs are details of systems that live inside this venue.

@@ -1,5 +1,3 @@
-# Shuck Month
-
 A working concept for an annual public game jam organised by Shuck. The jam is Shuck Month. Shuck hosts it and participates in it. Pre-launch idea, not yet a commitment.
 
 ## The shape of the idea

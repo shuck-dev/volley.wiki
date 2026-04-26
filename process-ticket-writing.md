@@ -1,5 +1,3 @@
-# Ticket Writing Guide
-
 How we write issues so anyone can pick up work without a briefing call: team members and open-source contributors arriving cold from a link. The goal is tickets that describe outcomes clearly enough for a stranger to make good decisions, without locking them into one solution.
 
 Shuck plans internally in Linear and mirrors the public work to GitHub issues. Open-source contributors work through GitHub, which has everything needed to pick up and ship a ticket. The "For contributors" section below is the short version for contributors.

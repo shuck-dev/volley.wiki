@@ -1,5 +1,3 @@
-# Inspirations
-
 Works Volley! has looked at. See [Direction](art-direction) for the themes drawn from them. Listed here for attribution and as pointers for contributors who want to go deeper.
 
 Inclusion here is a reference, not a claim of derivation.

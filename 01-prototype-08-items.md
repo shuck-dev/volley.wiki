@@ -1,5 +1,3 @@
-# Items, the Court, and the Kit
-
 Every owned thing is an item. All owned items together are **the kit**.
 
 Each item is either **active** (on the court, effects running) or **inactive** (at rest, generating passive FP). Active and inactive are orthogonal to the kit: they describe the item's current state, not whether it's owned.

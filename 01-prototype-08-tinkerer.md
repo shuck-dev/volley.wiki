@@ -1,5 +1,3 @@
-# The Tinkerer at Work
-
 A character with a workbench. The player drops items off; the tinkerer works at their own pace; finished items land on a done tray. Destruction mechanics live here (narrative: `08-items.md`).
 
 **Dependencies:** Venue (`08-venue.md`), Items (`08-items.md`), ItemManager (`08-item-manager.md`).

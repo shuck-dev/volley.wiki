@@ -1,5 +1,3 @@
-# Angle 6: Market Context
-
 Research notes for the stage-setting paragraph. Grounded facts only.
 
 ## 1. Steam release volume

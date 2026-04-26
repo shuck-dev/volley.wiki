@@ -1,5 +1,3 @@
-# Fact-check report
-
 Generated: 2026-04-18
 
 ## Summary

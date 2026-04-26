@@ -1,5 +1,3 @@
-# Angle 4: Open Source Earns
-
 Evidence that open-source games sell, and that open tools underpin a generation of indie work.
 
 ## Mindustry (Anuken)

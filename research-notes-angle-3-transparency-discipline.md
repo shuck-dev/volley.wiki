@@ -1,5 +1,3 @@
-# Angle 3: Radical development transparency as engineering culture
-
 Reportorial notes. Primary sources where possible; quotes marked verbatim.
 
 ## Factorio / Friday Facts (Wube Software)

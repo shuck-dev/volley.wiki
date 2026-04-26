@@ -1,5 +1,3 @@
-# Round-two hostile review: in the voice of the opposition
-
 This review is harder than the first. It uses the actual rhetoric of the camps that disagree with the essay's positions. Each camp's section opens by establishing their idiom, then attacks the essay in their voice. Round one's "engage" recommendations have largely been applied: section 02 now contains a definitional anchor, section 11 names Anthropic's RSP, METR, and the UK AISI, section 13 finally names *Airscape* as a failure case, section 10 closes on "open at every layer that touches its players, closed at the layers that touch its money", and section 04 distinguishes presence from open source. Round two assumes those fixes are present and pushes on what they did not solve.
 
 ## Camp A: The accelerationist / anti-pause critique

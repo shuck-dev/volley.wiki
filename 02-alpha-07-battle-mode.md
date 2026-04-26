@@ -1,5 +1,3 @@
-# Battle Mode
-
 Regular pong but against the rival instead of with a partner. Both sides have items and effects. No special rules, no different objectives. Just pong against someone who's trying to win.
 
 ---

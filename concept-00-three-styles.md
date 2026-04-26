@@ -1,5 +1,3 @@
-# The Three Styles
-
 The high-level architecture of Volley as a game. This doc carries the shape and how the three styles relate; per-arc docs in this folder carry the detail.
 
 This is a working set of docs. Refinement passes follow.

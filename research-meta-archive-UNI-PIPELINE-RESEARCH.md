@@ -1,5 +1,3 @@
-# University Pathway Research
-
 Backing the essay's claim that the **university-to-real-projects pathway** for junior engineers has shrunk between 2023 and 2026. Each finding is keyed to a primary source. Bibliography duplicates checked against `/home/josh/gamedev/volley/designs/research/drafts/section-15-sources.md` (no overlap).
 
 ---

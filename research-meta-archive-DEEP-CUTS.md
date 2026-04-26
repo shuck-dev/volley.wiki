@@ -1,5 +1,3 @@
-# Deep-cuts review
-
 The essay at 12,755 words is defensible but at the upper limit of what most readers will commit to. This document identifies which parts pay their weight and which do not, with the goal of letting the author choose a target length deliberately.
 
 ## Three target lengths and what each requires

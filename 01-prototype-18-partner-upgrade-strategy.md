@@ -1,5 +1,3 @@
-# Partner Upgrade Strategy
-
 ## Goal
 
 Define how partners scale with the player's progression so that no partner becomes a bottleneck or obsolete as the game advances.

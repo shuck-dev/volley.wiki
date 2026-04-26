@@ -1,5 +1,3 @@
-# Item Compendium
-
 Design for the item compendium UI: a reference screen where players can review the descriptions and effects of items they have fully mastered.
 
 ---

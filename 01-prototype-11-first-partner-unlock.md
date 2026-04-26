@@ -1,5 +1,3 @@
-# First Partner Unlock
-
 ## Goal
 Let the player spend FP to recruit Martha, their first partner, adding a second paddle on the right side of the net. When Martha is active, the right wall becomes a miss zone instead of a bounce surface. This is the first moment the game's cast exists in the world.
 

@@ -1,5 +1,3 @@
-# Balls on the Court
-
 The `ball` role adds permanent balls to the court. Effects add temporary ones.
 
 **Dependencies:** Items (`08-items.md`), ItemManager (`08-item-manager.md`), Roles (`08-roles.md`), Effect System (`07`).

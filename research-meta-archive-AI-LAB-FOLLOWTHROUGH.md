@@ -1,5 +1,3 @@
-# AI Lab Follow-Through: Are the "Real Commitments" Substantive?
-
 Research backing a sceptical re-read of the paragraph that calls Anthropic's RSP, METR's evaluations, and the UK AI Safety/Security Institute "real commitments." Sources collected April 2026; essay date April 2026. Highest existing reference in `designs/research/drafts/section-15-sources.md` is [162], so new placeholders begin at [163].
 
 ---

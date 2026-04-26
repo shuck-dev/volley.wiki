@@ -1,5 +1,3 @@
-# Angle 5: Build-in-Public and the Open-Source Lineage
-
 Context for the argument that open development is a durable cross-discipline pattern, not a games-specific fad.
 
 ## Linus Torvalds and Linux

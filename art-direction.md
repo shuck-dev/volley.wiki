@@ -1,5 +1,3 @@
-# Art Direction
-
 The creative direction for Volley!, distilled into themes. This doc translates the feel we want into rules the [Art Bible](art-bible) can formalise, and it explains why specific works in the [Inspirations](art-inspirations) list matter.
 
 This layer is narrative. The bible is the decision layer.

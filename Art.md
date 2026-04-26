@@ -1,5 +1,3 @@
-# Art
-
 The living reference for Volley!'s visual direction. Concept studies and production assets both brief against these docs.
 
 | Doc | Purpose |

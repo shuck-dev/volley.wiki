@@ -1,5 +1,3 @@
-# Clue Ladder
-
 How the game hints at the truth across pre-break play. The ladder is not a system. It's an authoring discipline: each piece of content is written for the progression moment it appears at.
 
 ---

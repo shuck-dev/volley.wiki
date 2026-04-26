@@ -1,5 +1,3 @@
-# Why AI Loves Em Dashes
-
 A short paper on a typographic tic with surprisingly load-bearing causes.
 
 ## The observation

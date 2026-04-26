@@ -1,5 +1,3 @@
-# Partner AI
-
 ## Goal
 
 Design a shared AI controller interface that both autoplay and partner AI extend from, with an improved tracking algorithm and editor-configurable tuning. The design should be extensible enough that future partners or AI modes can override behaviour without forking the codebase.

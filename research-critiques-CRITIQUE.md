@@ -1,5 +1,3 @@
-# Counter-point review of "The Case for Open-source Game Development"
-
 A hostile-reader review focused on weakest seams, not on tone or copy. Each persona is read in turn.
 
 ## 1. The pragmatic indie developer's critique

@@ -1,5 +1,3 @@
-# Ball Dynamics
-
 Design review of the ball physics model: what stays, what changes, and why. Answers the seven questions raised in SH-83 so that ball feel and the planned item effects (`Dead Weight`, `The Call`, `The Stray`, `Cadence`) can be implemented against a single coherent model.
 
 **Points:** Spike

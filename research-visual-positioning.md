@@ -1,5 +1,3 @@
-# Visual Positioning
-
 Where Volley! sits visually among its neighbours, and where the territory is still open.
 
 ---

@@ -1,5 +1,3 @@
-# Make Fun Pass
-
 ## Goal
 Run the complete prototype as a player and validate that the core loops are actually fun before moving to v0.5. This is a structured playtest and tuning pass — not a feature sprint. No new features ship here. Things that feel bad get fixed.
 

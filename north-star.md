@@ -1,5 +1,3 @@
-# Volley! - North Star
-
 ## What is this game?
 
 An idle pong game that lives on your desktop. A small window, always there, gently bouncing away while you work. Your paddle has a dream: beat the world volley record. You train, buy items, recruit partners, and inch toward that number one bounce at a time.

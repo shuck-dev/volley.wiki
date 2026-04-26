@@ -1,5 +1,3 @@
-# Stat Modifiers and Prototype Items
-
 Spike output for SH-40. Defines the item effect framework and 8 prototype items.
 
 ---

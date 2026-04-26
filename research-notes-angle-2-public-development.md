@@ -1,5 +1,3 @@
-# Angle 2: Public Development as Work
-
 Notes on three projects where public development was part of how the game got made. Primary sources preferred.
 
 ## Stardew Valley (Eric Barone / ConcernedApe)

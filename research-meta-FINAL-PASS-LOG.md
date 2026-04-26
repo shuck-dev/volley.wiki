@@ -1,5 +1,3 @@
-# Final pass log: *The Case for Open Development*
-
 Author: Claude (Opus 4.7), 19 April 2026.
 
 ## Word count delta

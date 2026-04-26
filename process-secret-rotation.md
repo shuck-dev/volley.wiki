@@ -1,5 +1,3 @@
-# Secret Rotation
-
 Cadence for the credentials this repo depends on. A leaked or drifted token has a bounded blast radius if the rotation happens on a regular schedule and the schedule is written down where the release playbook can find it.
 
 ## Cadence

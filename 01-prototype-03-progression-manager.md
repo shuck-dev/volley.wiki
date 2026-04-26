@@ -1,5 +1,3 @@
-# Progression Manager
-
 ## Goal
 
 Centralise progression milestone checks into a single system that reacts to game state changes and unlocks features when conditions are met. The Progression Manager sits between the raw data (ProgressionData) and the features that gate on progression (clearance, future milestones). It owns the "when does X unlock?" question so that individual systems do not have to.

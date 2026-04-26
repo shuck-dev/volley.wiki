@@ -1,5 +1,3 @@
-# Writing Scope
-
 ## Overview
 
 Total writing scope for item and character content across the full game. Prototype authors 8 pre-break items. The full pre-break set ships in Alpha. Post-break items ship in Beta.

@@ -1,5 +1,3 @@
-# Style guide for the open-development essay
-
 This is the working style guide for every contributor (human or agent) editing the essay in `designs/research/drafts/`. Read it once before touching a section; follow it on every line.
 
 ## Purpose of the document

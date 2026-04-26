@@ -1,5 +1,3 @@
-# Research
-
 Background research that informs Volley!'s direction. Each doc stands alone; together they give the context behind the choices the design and art docs make.
 
 ## The essay

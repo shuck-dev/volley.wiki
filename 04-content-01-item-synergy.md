@@ -1,5 +1,3 @@
-# Item Synergy Design
-
 Spike output for item synergy principles. Defines how items signal their partnerships through gameplay rather than UI.
 
 ---

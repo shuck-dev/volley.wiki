@@ -1,5 +1,3 @@
-# Tech-Founder Game Studios
-
 ## One-line answer
 
 Making a good game is the priority. The tech founders who ship are the ones who treat that as primary and then make sure the supporting surfaces are covered: art direction, scope discipline, team coordination, and the marketing-producing-financing surface. Each of those is owned by the founder, by a co-founder, or by a partner, but never left implicit. The systems-game cluster in the archive is a tooling preference, not a destiny; the common cause of survival is keeping the game first while making sure none of the supporting surfaces fall off the calendar.

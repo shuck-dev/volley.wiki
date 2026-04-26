@@ -1,5 +1,3 @@
-# Art Bible
-
 The canonical rules for Volley!'s visual direction. Every concept study and production asset briefs against this doc.
 
 The bible is the decision layer. [Direction](art-direction) is the narrative; this is the rulebook.

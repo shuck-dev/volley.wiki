@@ -1,5 +1,3 @@
-# Angle 7: Junior Training Pathways, AI, and Open Source as Apprenticeship
-
 Reportorial notes. Quotes verbatim where marked. Flag where a figure is widely repeated but traces to a single source.
 
 ## 1. Entry-level tech hiring collapse, 2023–2025

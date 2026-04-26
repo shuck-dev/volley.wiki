@@ -1,5 +1,3 @@
-# Item Roles
-
 Every item declares one of three roles. The role decides where it goes on the court, who owns its prop, and what gesture the player uses to move it.
 
 **Dependencies:** Items (`08-items.md`), Venue (`08-venue.md`), ItemManager (`08-item-manager.md`), Fixtures (`08-fixtures.md`).

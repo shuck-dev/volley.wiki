@@ -1,5 +1,3 @@
-# Design Documents
-
 The design thinking behind Volley!, organised by subject. Each folder has its own INDEX listing the docs inside.
 
 ## Start here

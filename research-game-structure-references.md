@@ -1,5 +1,3 @@
-# Multi-Register Game Structures: A Pattern Reading
-
 ## What this doc is
 
 Volley has three registers: a bright Construction the protagonist actively maintains, a Reality that arrives when the maintenance fails, and a Reconstruction that returns to the bright shape carrying what Reality showed. The game needs lineage. Other developers have built two-world and break-the-construction shapes before, and the strongest of them did specific, traceable, attributable things to make the shape land. This doc analyses those decisions, organised by pattern rather than by game. Games appear as evidence for patterns; each pattern closes with what Volley can lift from it.

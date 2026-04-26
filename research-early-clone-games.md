@@ -1,5 +1,3 @@
-# Early Clone Games: Pong, Breakout, and the Culture of Copying
-
 Research into why Breakout spawned a richer, more enduring lineage of clones than Pong, and how cloning shaped the early game industry.
 
 ---

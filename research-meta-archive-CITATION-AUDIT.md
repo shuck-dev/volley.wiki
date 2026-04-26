@@ -1,5 +1,3 @@
-# Citation Audit
-
 Audit of inline citations in `drafts/section-01-the-mark.md` through `section-14-close.md` against the bibliography in `drafts/section-15-sources.md`.
 
 Methodology: extracted every `#ref-N` inline reference, mapped to bibliography entries, then read the surrounding sentence at each inline location and compared the cited source's content to the claim. Web-fetched sources where the bibliography text was ambiguous or the quotation was load-bearing.

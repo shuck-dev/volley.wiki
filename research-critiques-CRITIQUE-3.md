@@ -1,5 +1,3 @@
-# Round-three hostile review: every field the essay touches
-
 This review treats the essay as it would be received by named experts in each domain it claims to speak about. Each section opens with the critic and their work, then channels their objection in their own conceptual vocabulary. Rounds one and two already converted the obvious sceptics (pragmatic indie, AI executive, journalist; e/acc, Yu/Blow, DeVault). Round three is wider: scholars and theorists from outside the essay's comfort zone whose disciplinary frames cut against its assumptions.
 
 ## The fields the essay touches

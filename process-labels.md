@@ -1,5 +1,3 @@
-# Labels
-
 Every ticket carries one intent label that names its discipline and its tier. Labels drive ticket shape (see [Ticket Writing](process-ticket-writing)), branch naming (see [Contributing](CONTRIBUTING)), and how `new-branch.sh` sets the branch prefix.
 
 ## Taxonomy

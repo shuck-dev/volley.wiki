@@ -1,5 +1,3 @@
-# Roadmap
-
 Volley! ships in five phases. Each name below is the state the game is in at the end of that phase. The real plan lives on Linear, in the cycles and projects under each phase; this page is the long view.
 
 ## Prototype

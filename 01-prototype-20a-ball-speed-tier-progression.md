@@ -1,5 +1,3 @@
-# Ball Speed Tier Progression
-
 Design companion to SH-88. Where [20 Ball Speed Tiers and Physics Ceiling](01-prototype-20-ball-speed-tiers) owns the physics ceiling, tier math, and item stat interactions, this doc owns the game-design side: why tiers exist at all, what the player earns when they reach the top of one, and what a tier climb feels like from inside a rally.
 
 ## Why tiers exist

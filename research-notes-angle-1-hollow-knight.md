@@ -1,5 +1,3 @@
-# Angle 1: Hollow Knight Kickstarter as Audience Formation
-
 Research notes. Cited facts and direct quotes; not prose.
 
 ## 1. Final campaign numbers (close, Dec 2014)

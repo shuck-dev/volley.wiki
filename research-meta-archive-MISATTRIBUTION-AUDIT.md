@@ -1,5 +1,3 @@
-# Misattribution audit — "The Case for Open Development"
-
 Generated: 2026-04-19
 
 Scope: every named figure plus attached claim, stat, or quote across sections 01–14 and the bibliography in section-15-sources.md. Pattern being hunted: a primary source (researcher, analyst, company) whose work has been relabelled under a popularizer (writer, blogger, podcaster) in the text.

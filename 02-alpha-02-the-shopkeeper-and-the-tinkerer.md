@@ -1,5 +1,3 @@
-# The Shopkeeper and the Tinkerer
-
 ## Who they are
 
 **The Shopkeeper** is the main character's projection of someone they pushed away. The friend who tried to help after the best friend died and got shut out. What runs the shop is the main character's constructed idea of that person: their warmth, their enthusiasm, their slightly-too-eager-to-please energy. It is an act of love and denial at the same time.

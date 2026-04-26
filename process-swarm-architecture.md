@@ -1,5 +1,3 @@
-# Swarm architecture
-
 How Volley's parallel agent system is shaped, why it is shaped that way, and where the open edges still are. Reference material (role rosters, commit templates, tier table) lives in [`ai/swarm/README.md`](ai-swarm-README); the live coordination board lives in [`ai/PARALLEL.md`](ai-PARALLEL). This doc is the design layer above both.
 
 ## The Gru model

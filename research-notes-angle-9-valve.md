@@ -1,5 +1,3 @@
-# Angle 9: Valve as the heaviest-scale evidence for open development
-
 Reportorial notes for the section arguing Valve proves open-development principles scale. Valve is not an indie, not a hobby project, not a tool foundation. At every layer the customer touches, it operates closer to open development than to closed-shop industry practice.
 
 ## 1. Steam Workshop

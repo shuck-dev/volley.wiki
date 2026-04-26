@@ -1,5 +1,3 @@
-# Upgrade Shop
-
 ## Goal
 Design and implement the player-facing shop: a rotating selection of items the player can browse and purchase with FP. The rotation system ensures the right items appear at the right moments without feeling scripted.
 

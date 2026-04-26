@@ -1,5 +1,3 @@
-# The Break Scene
-
 The playable sequence between pre-break and post-break. The player leaves the pong world and walks through the main character's hometown.
 
 ---

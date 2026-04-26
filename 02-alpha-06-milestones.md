@@ -1,5 +1,3 @@
-# Milestones
-
 Streak milestones, badges, and the post-break badge activation system.
 
 ---

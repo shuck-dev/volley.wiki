@@ -1,5 +1,3 @@
-# Shop Narrative Design
-
 How the shop changes across game phases and how item acquisition shifts post-break. This doc will be reworked as part of the narrative rework to use the new phase structure.
 
 ---

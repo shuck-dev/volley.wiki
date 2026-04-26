@@ -1,5 +1,3 @@
-# Content Updates
-
 Supplementary content that enriches the main game. Structurally complete without these.
 
 | # | Doc |

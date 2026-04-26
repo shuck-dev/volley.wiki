@@ -1,5 +1,3 @@
-# Structural proposal for the open-development essay
-
 Internal working document. Not part of the essay. Companion to `STYLE.md`. The essay currently runs sixteen section files (00 through 15) and around 10,800 words. This proposal organises those sections into a three-part book structure, places a nut graf, recommends an epigraph, and asks whether a brief preface is warranted.
 
 ## Part structure

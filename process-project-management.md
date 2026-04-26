@@ -1,5 +1,3 @@
-# Project management
-
 How Shuck shapes, sizes, splits, names, and orders Linear projects. Ticket-level guidance lives in [`ticket-writing.md`](process-ticket-writing); this doc is about the layer above.
 
 ## What a project holds

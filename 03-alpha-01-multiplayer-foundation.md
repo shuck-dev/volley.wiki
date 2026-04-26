@@ -1,5 +1,3 @@
-# Multiplayer Foundation
-
 ## Goal
 
 Lay the architectural foundation for local and online multiplayer during Alpha, so that all game logic written from this point forward is multiplayer-ready. The actual multiplayer modes ship in Content Updates, but the state management pattern that makes them possible goes in now.
