@@ -1,6 +1,6 @@
 How the prose, scenes, and dialogue of Volley get made. Not what the story is: that lives in [`outline.md`](narrative-outline) (sibling, in flight). This is the craft register the writing aims for, line by line.
 
-The prose voice lives in [`../../ai/STYLE.md`](ai-STYLE). The world canon sits in [`../01-prototype/artist-world-bible.md`](01-prototype-artist-world-bible). The protagonist's interior is in [`../characters/protagonist.md`](characters-protagonist). The structural spine is in [`../concept/`](../concept/). Read those first; this doc tells you how to write inside them.
+The prose voice lives in [`../../ai/STYLE.md`](ai-STYLE). The world canon sits in [`../art/bible.md`](art-bible). The protagonist's interior is in [`../characters/protagonist.md`](characters-protagonist). The structural spine is in [`../concept/`](../concept/). Read those first; this doc tells you how to write inside them.
 
 ## Scene construction
 
