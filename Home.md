@@ -13,18 +13,18 @@ The design thinking behind Volley!, organised by subject. Each folder has its ow
 
 | Phase | Folder | Description |
 |---|---|---|
-| Prototype | [01-prototype/](01-prototype-INDEX) | Public demo on itch.io |
-| Alpha | [02-alpha/](02-alpha-INDEX) | Pre-break content-complete |
-| Beta | [03-beta/](03-beta-INDEX) | Full game structure, all phases playable |
-| Content Updates | [04-content/](04-content-INDEX) | Supplementary content |
+| Prototype | [01-prototype/](01-Prototype) | Public demo on itch.io |
+| Alpha | [02-alpha/](02-Alpha) | Pre-break content-complete |
+| Beta | [03-beta/](03-Beta) | Full game structure, all phases playable |
+| Content Updates | [04-content/](04-Content) | Supplementary content |
 
 ## By discipline
 
 | Folder | Description |
 |---|---|
-| [art/](art-INDEX) | The art bible, direction, style workshop, and inspirations |
+| [art/](Art) | The art bible, direction, style workshop, and inspirations |
 | [platform/](platform-threaded-web-export) | Platform and distribution decisions (web export, hosting) |
-| [roadmaps/](roadmaps-INDEX) | Discipline-specific roadmap breakdowns |
+| [roadmaps/](Roadmaps) | Discipline-specific roadmap breakdowns |
 
 ## Process
 
@@ -36,7 +36,7 @@ The design thinking behind Volley!, organised by subject. Each folder has its ow
 
 ## Research
 
-See [research/INDEX.md](research-INDEX) for the full list.
+See [research/INDEX.md](Research) for the full list.
 
 | Doc | Description |
 |---|---|
