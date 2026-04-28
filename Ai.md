@@ -1,4 +1,4 @@
-How the agent system that helps build Volley! is shaped, and what it's allowed to do. The runtime reference (role rosters, commit templates, tier table) lives in [`ai/swarm/README.md`](ai-swarm-README); the live coordination board lives in [`ai/PARALLEL.md`](ai-PARALLEL). This folder is the design layer above both.
+How the agent system that helps build Volley! is shaped, and what it's allowed to do. The runtime reference (role rosters, commit templates, tier table) lives in [`ai/swarm/README.md`](ai-swarm-README); the protocol canon lives in [`ai/skills/gru/dispatch.md`](ai-skills-gru-dispatch), [`ai/skills/minions/commits.md`](ai-skills-minions-commits), and [`ai/skills/minions/reviewers.md`](ai-skills-minions-reviewers). What's in flight reads off Linear's `Dispatched` state and `gh pr list`, not a tracked board. This folder is the design layer above all of those.
 
 | Doc | Purpose |
 |---|---|
