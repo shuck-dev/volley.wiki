@@ -4,10 +4,10 @@ The bible says what the work feels like. The art-side pipeline says how a sprite
 
 ## Documents
 
-- [Colour grade pipeline](tech-art-grading): per-style and per-venue LUTs, the authoring contract for neutral sprites, and the runtime shader that applies the grade.
+- [Colour grade pipeline](Tech-Art-Grading): per-style and per-venue LUTs, the authoring contract for neutral sprites, and the runtime shader that applies the grade.
 
 ## Related
 
-- [Art tech pipeline](art-tech-pipeline): asset delivery, import settings, folder structure, performance budgets.
-- [Artist tech context](01-prototype-artist-tech-context): the engine the world is painted into.
-- [World bible](art-bible): the canon the rendering serves.
+- [Art tech pipeline](Art-Tech-Pipeline): asset delivery, import settings, folder structure, performance budgets.
+- [Artist tech context](01-Prototype-Artist-Tech-Context): the engine the world is painted into.
+- [World bible](Art-Bible): the canon the rendering serves.

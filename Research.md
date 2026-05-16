@@ -4,16 +4,17 @@ Background research that informs Volley!'s direction. Each doc stands alone; tog
 
 | Doc | Purpose |
 |---|---|
-| [The Case for Open Development](research-the-case-for-open-development) | The published essay. ~15,900 words across fourteen sections plus bibliography. The case for open development as the most reliable practice for a new indie to be seen, with implications past games. |
-| [STYLE.md](research-STYLE) | The style guide every editor (human or agent) reads before touching the essay. Voice, forbidden tics, citation rules, narrative momentum, AI prose tells. |
+| [The Case for Open Development](Research-the-Case-for-Open-Development) | The published essay. ~15,900 words across fourteen sections plus bibliography. The case for open development as the most reliable practice for a new indie to be seen, with implications past games. |
+| [STYLE.md](Research-STYLE) | The style guide every editor (human or agent) reads before touching the essay. Voice, forbidden tics, citation rules, narrative momentum, AI prose tells. |
 
 ## Sister research
 
 | Doc | Purpose |
 |---|---|
-| [Visual Positioning](research-visual-positioning) | Where Volley! sits visually among idle, desktop, and sport games. Reasoning behind the hand-drawn, live-scene direction. |
-| [Early Clone Games](research-early-clone-games) | Why Breakout's clone lineage outlasted Pong's, and what cloning shaped in the early industry. |
-| [Open Development Plan](research-open-development-plan) | Earlier internal plan that seeded the essay. |
+| [Visual Positioning](Research-Visual-Positioning) | Where Volley! sits visually among idle, desktop, and sport games. Reasoning behind the hand-drawn, live-scene direction. |
+| [Early Clone Games](Research-Early-Clone-Games) | Why Breakout's clone lineage outlasted Pong's, and what cloning shaped in the early industry. |
+| [Open Development Plan](Research-Open-Development-Plan) | Earlier internal plan that seeded the essay. |
+| [Paddle Bounce](Research-Paddle-Bounce) | How paddle-and-ball games actually compute return angle. Background for `01-prototype/tech/03-paddle-bounce.md`. |
 
 ## Working folders
 
