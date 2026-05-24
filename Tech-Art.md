@@ -10,4 +10,4 @@ The bible says what the work feels like. The art-side pipeline says how a sprite
 
 - [Art tech pipeline](Art-Tech-Pipeline): asset delivery, import settings, folder structure, performance budgets.
 - [Artist tech context](01-Prototype-Artist-Tech-Context): the engine the world is painted into.
-- [World bible](Art-Bible): the canon the rendering serves.
+- [World bible](Art-Bible): the design the rendering serves.

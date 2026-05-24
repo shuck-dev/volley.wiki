@@ -1,6 +1,6 @@
 How Volley!'s visual direction becomes Godot. Partner document to the [Art Bible](Art-Bible): the bible says what the work feels like, this doc says how it gets built.
 
-This is a living spike. Colours, typography, and per-character notes still route through the bible. Pipeline structure is locked here so contributors can deliver art against it before the final style guide lands.
+This is a living spike. Colours, typography, and per-character notes still route through the bible. Pipeline structure is locked here so contributors can deliver art against it before the style guide lands in full.
 
 ---
 
@@ -65,7 +65,7 @@ assets/
   vfx/                        hit sparks, miss reactions, streak glow
 ```
 
-One asset, one canonical path. If the shop and the kit both show the same item, they reference the same PNG in `surfaces/`. If the pinboard shows it in the world and a HUD slot shows it as an icon, same file. Duplicated sprites rot separately.
+One asset, one path. If the shop and the kit both show the same item, they reference the same PNG in `surfaces/`. If the pinboard shows it in the world and a HUD slot shows it as an icon, same file. Duplicated sprites rot separately.
 
 File names are `lower_snake_case.png`. Animation frames suffix the state: `martha_idle_01.png`, `martha_idle_02.png`, `martha_hit.png`. Styles suffix the file: `kitchen_real.png` alongside `kitchen_constructed.png`. Each style ships its own painted asset (see [Style shift](#style-shift)).
 
@@ -252,7 +252,7 @@ The workflow that takes a finished asset from an artist's machine to the game.
     - Wires the sprite into the relevant scene (`node_ops` + `save_scene`, never by hand-editing `.tscn`).
     - Adds an `AnimatedSprite2D` + `SpriteFrames` resource where animation is involved.
     - Verifies with `spatial_audit` and a smoke play.
-5. **Review.** The PR carries the [`asset`](Process-Labels#art) label (art, produce tier). Label-dispatched specialist reviewers pick it up from there; asset-pipeline checks import settings, path, and `.import` sidecar, and godot-scene checks scene wiring. Integration work that grows a new engine capability instead carries [`feature`](Process-Labels#tech) (tech, produce); spikes like this document carry [`spike`](Process-Labels#tech).
+5. **Review.** The PR carries the `asset` label (art, produce tier). Label-dispatched specialist reviewers pick it up from there; asset-pipeline checks import settings, path, and `.import` sidecar, and godot-scene checks scene wiring. Integration work that grows a new engine capability instead carries `feature` (tech, produce); spikes like this document carry `spike`.
 
 The artist does not open PRs. The integration PR is the contract: everything needed to get the asset into the game lives there, reviewable in one place.
 

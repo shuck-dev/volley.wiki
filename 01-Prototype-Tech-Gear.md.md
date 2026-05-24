@@ -1,4 +1,4 @@
-Tech spec for the gear capacity model in [`../design/gear.md`](01-Prototype-Design-Gear). Covers the capacity stat on the character, the drop target on the character, the `ItemManager` surface, and the timeout gate.
+Tech spec for the gear capacity model. Covers the capacity stat on the character, the drop target on the character, the `ItemManager` surface, and the timeout gate.
 
 ## Capacity
 

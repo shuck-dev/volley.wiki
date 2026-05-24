@@ -1,4 +1,4 @@
-How the agent system that helps build Volley! is shaped, and what it's allowed to do. The runtime reference (role rosters, commit templates, tier table) lives in [`ai/swarm/README.md`](Ai-Swarm-README); the protocol canon lives in [`ai/skills/gru/dispatch.md`](Ai-Skills-Gru-Dispatch), [`ai/skills/minions/commits.md`](Ai-Skills-Minions-Commits), and [`ai/skills/minions/reviewers.md`](Ai-Skills-Minions-Reviewers). What's in flight reads off Linear's `Dispatched` state and `gh pr list`, not a tracked board. This folder is the design layer above all of those.
+How the agent system that helps build Volley! is shaped, and what it's allowed to do. The runtime reference (role rosters, commit templates, tier table) lives in [`ai/swarm/README.md`](Ai-Swarm-README); the protocol material lives in [`ai/skills/gru/dispatch.md`](Ai-Skills-Gru-Dispatch), [`ai/skills/minions/commits.md`](Ai-Skills-Minions-Commits), and [`ai/skills/minions/reviewers.md`](Ai-Skills-Minions-Reviewers). What's in flight reads off Linear's `Dispatched` state and `gh pr list`, not a tracked board. This folder is the design layer above all of those.
 
 | Doc | Purpose |
 |---|---|

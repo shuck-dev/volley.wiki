@@ -1,4 +1,4 @@
-Gear is what the player attaches to the main character to change how that character plays. Tech spec follows in [`../tech/gear.md`](01-Prototype-Tech-Gear); narrative grounding sits in [`../narrative/gear.md`](01-Prototype-Narrative-Gear).
+Gear is what the player attaches to the main character to change how that character plays.
 
 ## Capacity
 

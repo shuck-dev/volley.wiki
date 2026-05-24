@@ -1,4 +1,4 @@
-Technical design for the unified effect framework. All gameplay modifiers (items, partners, future sources) flow through one system. Per-item effect blocks and cost tables live in [`05-items.md`](01-Prototype-Tech-05-Items); player-facing item flavour lives in [`../design/items.md`](01-Prototype-Design-Items).
+Technical design for the unified effect framework. All gameplay modifiers (items, partners, future sources) flow through one system.
 
 ---
 
