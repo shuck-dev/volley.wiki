@@ -38,3 +38,4 @@ The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 | 20 | [Ball Speed Tiers and Physics Ceiling](01-Prototype-20-Ball-Speed-Tiers) |
 | 20a | [Ball Speed Tier Progression](01-Prototype-20a-Ball-Speed-Tier-Progression) |
 | 21 | [Ball Lifecycle](01-Prototype-Tech-02-Ball-Lifecycle) |
+| 22 | [Levitation Progression](01-Prototype-Design-Levitation-Progression) |
