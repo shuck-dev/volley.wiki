@@ -2,7 +2,7 @@ Three mission shapes. Each has a distinct entry, a distinct deliverable, and a d
 
 Pick the shape before the codename. Dispatching the wrong shape adds overhead (planner for a one-line typo) or misses verification (no repro for a player-visible bug).
 
-Pairs with [`missions-and-projects.md`](Process-Missions-and-Projects) (the nouns) and [`dandori.md`](Process-Dandori) (the planning interrogation).
+Pairs with [`missions-and-projects.md`](Process-Missions-and-Projects) (the nouns) and [`dandori.md`](Process-Dandori) (stage 4, the impl plan).
 
 ## Bug
 
