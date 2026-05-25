@@ -3,5 +3,6 @@ How the agent system that helps build Volley! is shaped, and what it's allowed t
 | Doc | Purpose |
 |---|---|
 | [Swarm Architecture](Ai-Swarm-Architecture) | The ten-stage mission lifecycle (interrogate through cleanup), then the rationale: the Gru-and-minions model, two pools, scratchpad layout, worktree discipline, session tiers, PR verdict flow, and the open spikes still in motion. |
+| [Dispatcher Focus and WIP](Ai-Dispatcher-Focus-and-Wip) | Why the dispatcher caps its own open coordination threads and parallelises through fan-out: the throughput math, the switching tax, and the orchestrator-worker evidence. |
 
 Related research, kept under [`research/`](Research-the-Case-for-Open-Development): the open-development essay touches on what stays human in the work as AI takes over the boilerplate.
