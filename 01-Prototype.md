@@ -10,7 +10,9 @@ The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 | 05 | [Upgrade Shop Mechanics](01-Prototype-05-Upgrade-Shop-Mechanics) |
 | 06 | **Items** |
 |    | - [Items (design)](01-Prototype-Design-Items) |
+|    | - [Starter Items (design)](01-Prototype-Design-Starter-Items) |
 |    | - [Prototype Item Effect Blocks (tech)](01-Prototype-Tech-05-Items) |
+|    | - [Starter Item Effect Blocks (tech)](01-Prototype-Tech-05a-Starter-Item-Effects) |
 | 07 | [Effect System](01-Prototype-Tech-04-Effect-System) |
 | 08 | **The Venue and Its Systems** |
 |    | - [The Venue](01-Prototype-08-Venue) |
