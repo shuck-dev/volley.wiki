@@ -15,6 +15,7 @@ Background research that informs Volley!'s direction. Each doc stands alone; tog
 | [Early Clone Games](Research-Early-Clone-Games) | Why Breakout's clone lineage outlasted Pong's, and what cloning shaped in the early industry. |
 | [Open Development Plan](Research-Open-Development-Plan) | Earlier internal plan that seeded the essay. |
 | [Paddle Bounce](Research-Paddle-Bounce) | How paddle-and-ball games actually compute return angle. Background for `01-prototype/tech/03-paddle-bounce.md`. |
+| [Points vs NoEstimates](Research-Points-vs-Noestimates) | The case for dropping story points: where points came from and the political reason they exist, why estimates miss (the planning fallacy) and why the velocity fix breaks (Goodhart), and the NoEstimates alternative of forecasting from flow. |
 
 ## Working folders
 
