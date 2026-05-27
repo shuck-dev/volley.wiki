@@ -11,8 +11,7 @@ The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 | 06 | **Items** |
 |    | - [Items (design)](01-Prototype-Design-Items) |
 |    | - [Starter Items (design)](01-Prototype-Design-Starter-Items) |
-|    | - [Prototype Item Effect Blocks (tech)](01-Prototype-Tech-05-Items) |
-|    | - [Starter Item Effect Blocks (tech)](01-Prototype-Tech-05a-Starter-Item-Effects) |
+|    | - [Item Effect Blocks (tech)](01-Prototype-Tech-05-Item-Effects) |
 | 07 | [Effect System](01-Prototype-Tech-04-Effect-System) |
 | 08 | **The Venue and Its Systems** |
 |    | - [The Venue](01-Prototype-08-Venue) |
@@ -41,3 +40,4 @@ The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 | 20a | [Ball Speed Tier Progression](01-Prototype-20a-Ball-Speed-Tier-Progression) |
 | 21 | [Ball Lifecycle](01-Prototype-Tech-02-Ball-Lifecycle) |
 | 22 | [Levitation Progression](01-Prototype-Design-Levitation-Progression) |
+| 23 | [Soul](01-Prototype-Design-Soul) |

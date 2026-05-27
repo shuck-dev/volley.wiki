@@ -141,7 +141,7 @@ It is a quiet, careful, generous piece of writing that happens to make a strong 
 
 ## Craft (the techniques the prose actually uses)
 
-The essay should not feel like a chore. It should feel like a person walking the reader through a real thought, with rhythm and weight. The techniques below are the ones the prose leans on. Use them deliberately. The companion piece [`visual-positioning.md`](Research-Visual-Positioning) is the in-house model: read it as an example of every technique on this list working together.
+The essay should not feel like a chore. It should feel like a person walking the reader through a real thought, with rhythm and weight. The techniques below are the ones the prose leans on. Use them deliberately. The companion piece [`visual-positioning.md`](Ai-Visual-Positioning) is the in-house model: read it as an example of every technique on this list working together.
 
 ### Throughline and circle-back
 

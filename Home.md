@@ -10,7 +10,7 @@ If you are an **artist** picking up a brief, read [Art / Bible](Art-Bible) first
 
 If you are an **engineer** new to the codebase, read [North Star](North-Star) and the active phase folder ([01-prototype/](01-Prototype)).
 
-If you are a **writer** working on copy, beats, or character voice, read [Narrative](Narrative) and [Research / STYLE](Research-STYLE).
+If you are a **writer** working on copy, beats, or character voice, read [Narrative](Narrative) and the essay [STYLE guide](Ai-STYLE).
 
 If you are one of **Josh's collaborators** looking for the settled design on a specific point, the discipline folder is the answer.
 
