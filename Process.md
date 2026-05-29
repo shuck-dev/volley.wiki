@@ -7,6 +7,7 @@ How the team writes, files, dispatches, and runs the work.
 | [Missions and Projects](Process-Missions-and-Projects) | Missions are milestones inside projects; the operating taxonomy. |
 | [Dandori](Process-Dandori) | The implementation plan, after filing, before dispatch. |
 | [Flow Shapes](Process-Flow-Shapes) | Bug / spike / feature flow shapes inside a mission. |
+| [Refactoring](Process-Refactoring) | Refactor as you go: cleaning the shape your change touches. |
 | [Project Management](Process-Project-Management) | How projects get sized, split, and retired. |
 | [Rituals Calendar](Process-Rituals-Calendar) | The recurring beats: cycles, debriefs, rides. |
 | [Shuck Month](Process-Shuck-Month) | The cycle and month rhythm. |
