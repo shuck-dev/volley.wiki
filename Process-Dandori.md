@@ -2,7 +2,7 @@ Dandori is stage 4 of the swarm lifecycle: the implementation plan, run after th
 
 Dandori narrows to four questions, per work unit: who works it, what it touches, how it is capped, and a confirm before go.
 
-Pairs with [`missions-and-projects.md`](Process-Missions-and-Projects) (the nouns), [`flow-shapes.md`](Process-Flow-Shapes) (the shapes work takes inside a mission), and the operational checklist in [`ai/skills/gru/dandori.md`](Ai-Skills-Gru-Dandori).
+Pairs with [`missions-and-projects.md`](Process-Missions-and-Projects) (the nouns), [`flow-shapes.md`](Process-Flow-Shapes) (the shapes work takes inside a mission), and the operational checklist in [`.claude/skills/dandori/SKILL.md`](.claude-Skills-Dandori-SKILL).
 
 ## 1. Crew
 
