@@ -37,6 +37,7 @@ The two-folder layout is the navigation: discipline tells you *what kind of doc*
 | [Narrative](Narrative) | The working arc, soul as a mechanic in fiction, the times. |
 | [Characters](Characters) | Profiles for the people in the protagonist's life. |
 | [Concept](Concept) | Per-mechanic and per-mechanic-set design specs. |
+| [Effect System](Effect-System-README) | The unified modifier framework: data-not-code, all sources, stat resolution, signal contract. |
 | [Tech-art](Tech-Art) | The seam between art and engine. |
 | [Process](Process) | How the team writes, files, dispatches, runs the work. |
 | [Research](Research) | Public essay, internal plans, references, structural studies. |

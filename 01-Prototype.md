@@ -12,7 +12,7 @@ The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 |    | - [Items (design)](01-Prototype-Design-Items) |
 |    | - [Starter Items (design)](01-Prototype-Design-Starter-Items) |
 |    | - [Item Effect Blocks (tech)](01-Prototype-Tech-05-Item-Effects) |
-| 07 | [Effect System](01-Prototype-Tech-04-Effect-System) |
+| 07 | [Effect System](Effect-System-README) |
 | 08 | **The Venue and Its Systems** |
 |    | - [The Venue](01-Prototype-08-Venue) |
 |    | - [Court Bounds and Miss](01-Prototype-Design-08-Court-Bounds) |
