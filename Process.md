@@ -10,5 +10,5 @@ How the team writes, files, dispatches, and runs the work.
 | [Refactoring](Process-Refactoring) | Refactor as you go: cleaning the shape your change touches. |
 | [Code Style](Process-Code-Style) | Inline comments explain why; `##` doc-comments describe the public API. |
 | [Project Management](Process-Project-Management) | How projects get sized, split, and retired. |
-| [Rituals Calendar](Process-Rituals-Calendar) | The recurring beats: cycles, debriefs, rides. |
+| [Rituals Calendar](Process-Rituals-Calendar) | The recurring beats: cycles, rides. |
 | [Shuck Month](Process-Shuck-Month) | The cycle and month rhythm. |
