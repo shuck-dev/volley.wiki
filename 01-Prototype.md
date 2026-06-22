@@ -6,12 +6,15 @@ The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 | 01 | [HUD Pass](01-Prototype-01-Hud-Pass) |
 | 02 | [Ball Scaling](01-Prototype-02-Ball-Scaling) |
 | 03 | [Idle Progression](01-Prototype-03-Idle-Progression) |
+|    | - [Save Versioning](01-Prototype-Tech-03-Save-Versioning) |
 | 04 | [Upgrade Shop](01-Prototype-04-Upgrade-Shop) |
 | 05 | [Upgrade Shop Mechanics](01-Prototype-05-Upgrade-Shop-Mechanics) |
 | 06 | **Items** |
 |    | - [Items (design)](01-Prototype-Design-Items) |
 |    | - [Starter Items (design)](01-Prototype-Design-Starter-Items) |
 |    | - [Item Effect Blocks (tech)](01-Prototype-Tech-05-Item-Effects) |
+|    | - [Gear (tech)](01-Prototype-Tech-Gear) |
+|    | - [Effect System (tech)](01-Prototype-Tech-Effect-System) |
 | 07 | [Effect System](Effect-System-README) |
 | 08 | **The Venue and Its Systems** |
 |    | - [The Venue](01-Prototype-08-Venue) |
@@ -36,9 +39,22 @@ The public demo on itch.io. Core loop, first-pass assets, playable by strangers.
 | 17 | [Partner AI](01-Prototype-17-Partner-Ai) |
 | 18 | [Partner Upgrade Strategy](01-Prototype-Design-Partner-Upgrade-Strategy) |
 | 19 | [Minified Paddle](01-Prototype-19-Minified-Paddle) |
+|    | - [Paddle Bounce](01-Prototype-Tech-03-Paddle-Bounce) |
+|    | - [Paddle Animation Collision (spike)](01-Prototype-Tech-2026-06-06-Paddle-Animation-Collision-Spike) |
+|    | - [Paddle Sprite Sizing Decouple](01-Prototype-Tech-2026-06-10-Paddle-Sprite-Sizing-Decouple) |
+|    | - [Racket Position Per State](01-Prototype-Tech-2026-06-22-Racket-Position-Per-State) |
 | 20 | [Ball Speed Tiers and Physics Ceiling](01-Prototype-20-Ball-Speed-Tiers) |
 | 20a | [Ball Speed Tier Progression](01-Prototype-20a-Ball-Speed-Tier-Progression) |
 | 21 | [Ball Lifecycle](01-Prototype-Tech-02-Ball-Lifecycle) |
 |    | - [Surface Physics Ownership (spike)](01-Prototype-Tech-2026-06-03-Surface-Physics-Ownership-Spike) |
+|    | - [Ball State Ownership (spike)](01-Prototype-Tech-Ball-State-Ownership-Spike) |
+|    | - [Rack State Ownership](01-Prototype-Tech-Rack-State-Ownership) |
+|    | - [Physics Layer Map](01-Prototype-Tech-2026-06-10-Physics-Layer-Map) |
 | 22 | [Levitation Progression](01-Prototype-Design-Levitation-Progression) |
 | 23 | [Soul](01-Prototype-Design-Soul) |
+| 24 | **Spikes and RCA** |
+|    | - [Settings Screen (spike)](01-Prototype-Tech-2026-06-11-Settings-Screen-Spike) |
+|    | - [Asset Versioning (spike)](01-Prototype-Tech-2026-06-11-Asset-Versioning-Spike) |
+|    | - [LFS Proxy Architecture](01-Prototype-Tech-2026-06-12-Lfs-Proxy-Architecture) |
+|    | - [Web Lag RCA](01-Prototype-Tech-Sh-462-Web-Lag-Rca) |
+|    | - [Threaded Web Export](01-Prototype-Tech-Threaded-Web-Export) |
