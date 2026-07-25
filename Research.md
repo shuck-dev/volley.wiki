@@ -6,7 +6,7 @@ Background research that informs Volley!'s direction. Each doc stands alone; tog
 |---|---|
 | [The Case for Open Development](Research-the-Case-for-Open-Development) | The published essay. ~15,900 words across fourteen sections plus bibliography. The case for open development as the most reliable practice for a new indie to be seen, with implications past games. |
 
-The essay's style guide and the planning, audit, and critique docs are agent-facing and now live under [`ai/`](Ai).
+The AI-tooling design docs live in the sister repo, `volley-ai`.
 
 ## Sister research
 
@@ -17,6 +17,7 @@ The essay's style guide and the planning, audit, and critique docs are agent-fac
 | [Open Development Plan](Research-Open-Development-Plan) | Earlier internal plan that seeded the essay. |
 | [Paddle Bounce](Research-Paddle-Bounce) | How paddle-and-ball games actually compute return angle. Background for `01-prototype/tech/03-paddle-bounce.md`. |
 | [Points vs NoEstimates](Research-Points-vs-Noestimates) | The case for dropping story points: where points came from and the political reason they exist, why estimates miss (the planning fallacy) and why the velocity fix breaks (Goodhart), and the NoEstimates alternative of forecasting from flow. |
+| [Why AI Loves Em-Dashes](Research-Why-Ai-Loves-Em-Dashes) | Research note on the em-dash prose tell, why the model reaches for it and how the no-em-dash rule counters it. |
 
 ## Working folders
 
