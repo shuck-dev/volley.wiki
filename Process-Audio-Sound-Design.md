@@ -1,4 +1,4 @@
-Everything that is not the score. The world's foreground and the player's interface. Like the [bible](Audio-Bible), this is the team's opening position; the per-event treatments belong to the practitioner who picks this up.
+Everything that is not the score. The world's foreground and the player's interface. Like the [bible](Process-Audio-Bible), this is the team's opening position; the per-event treatments belong to the practitioner who picks this up.
 
 ## The rally is the metronome
 
@@ -16,4 +16,4 @@ The bibles' "what we are not" rules apply here as well.
 
 ## Owners
 
-Sound design is its own discipline once the team grows. Currently it sits with the engine team. The composer ([Audio Bible](Audio-Bible)) does not write sound design.
+Sound design is its own discipline once the team grows. Currently it sits with the engine team. The composer ([Audio Bible](Process-Audio-Bible)) does not write sound design.

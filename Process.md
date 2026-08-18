@@ -1,4 +1,10 @@
-How the team writes, files, and runs the work.
+How the work gets made: writing it down, filing it, building it, and the craft disciplines that feed it.
+
+| Area | What lives there |
+|---|---|
+| [Art](Process-Art) | The visual direction, the pipeline, the references. |
+| [Audio](Process-Audio) | The score, the sound design, the engine seam. |
+| [Continuous integration](Ci) | Assets, the LFS proxy, exports. |
 
 | Doc | Purpose |
 |---|---|
@@ -11,3 +17,6 @@ How the team writes, files, and runs the work.
 | [Project Management](Process-Project-Management) | How projects get sized, split, and retired. |
 | [Rituals Calendar](Process-Rituals-Calendar) | The recurring beats: cycles and their Mondays. |
 | [Shuck Month](Process-Shuck-Month) | The cycle and month rhythm. |
+| [Secrets](Process-Secrets) | Keeping API keys out of world-readable files and out of the repo. |
+| [Make Fun](Process-Make-Fun) | The playtest and tuning pass. |
+| [Itch Description](Process-Itch-Description) | The store page copy. |

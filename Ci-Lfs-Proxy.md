@@ -1,5 +1,5 @@
 Implementation record for SH-489, standing up the R2-backed Git LFS pipeline the
-[asset-versioning spike](01-Prototype-Tech-2026-06-11-Asset-Versioning-Spike) decided. The spike chose the backend
+[asset-versioning spike](Ci-Asset-Versioning) decided. The spike chose the backend
 (Cloudflare R2 behind an LFS proxy); this record fixes how the proxy is built, how the bucket stays
 free of orphaned bytes, and the live infra it runs on.
 

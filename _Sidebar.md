@@ -1,31 +1,44 @@
 **[Home](Home)**
 
-**Top-level**
-- [Roadmap](roadmap)
-- [North Star](north-star)
+**Contributing**
+- [CONTRIBUTING.md](https://github.com/shuck-dev/volley/blob/main/CONTRIBUTING.md)
 
-**By phase**
-- [Prototype](01-Prototype)
-- [Alpha](02-Alpha)
-- [Beta](03-Beta)
-- [Content Updates](04-Content)
+**The game**
+- [Ball](Ball)
+- [Soul](Soul)
+- [Item](Item)
+- [Shop](Shop)
+- [Kit](Kit)
+- [Court](Court)
+- [Venue](Venue)
+- [Partner](Partner)
+- [Save](Save)
+- [Idle](Idle)
+- [Story](Story)
 
-**Art**
-- [Art](Art)
-
-**Narrative**
-- [Outline](narrative-outline)
-- [Discipline](narrative-discipline)
-
-**Tech-art**
-- [Tech-art](tech-art)
+**The Cast**
+- [Characters](Characters)
+- [Protagonist](Characters-Protagonist)
+- [Shopkeeper](Characters-Shopkeeper)
+- [Tinkerer](Characters-Tinkerer)
+- [Martha](Characters-Martha)
+- [Fern](Characters-Fern)
+- [Partners](Characters-Partners)
 
 **Process**
-- [Ticket Writing](process-ticket-writing)
-- [Labels](process-labels)
+- [Process](Process)
+- [Ticket Writing](Process-Ticket-Writing)
+- [Labels](Process-Labels)
+- [Code Style](Process-Code-Style)
+- [Art](Process-Art)
+- [Art Bible](Process-Art-Bible)
+- [Artist Brief](Process-Art-Brief)
+- [Audio](Process-Audio)
+- [Continuous integration](Ci)
 
-**Research**
-- [The Case for Open Development](research-the-case-for-open-development)
-- [STYLE](research-STYLE)
-- [Visual Positioning](research-visual-positioning)
-- [Early Clone Games](research-early-clone-games)
+**Reference**
+- [Spikes](Spikes)
+- [Research](Research)
+- [The Case for Open Development](Research-the-Case-for-Open-Development)
+- [North Star](North-Star)
+- [Roadmap](Roadmap)

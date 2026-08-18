@@ -1,6 +1,6 @@
 Spike SH-88. Defines a world max ball speed the 2D physics can reliably handle, the tier math on top of it, and how ball-speed items interact with the tier stack instead of raising a single linear cap.
 
-Companion design doc: [20a Ball Speed Tier Progression](01-Prototype-20a-Ball-Speed-Tier-Progression) covers the narrative framing and the reward ladder that sits on top of this ceiling.
+Companion design doc: [20a Ball Speed Tier Progression](Ball-Tier-Progression) covers the narrative framing and the reward ladder that sits on top of this ceiling.
 
 ## Goal
 
@@ -122,4 +122,4 @@ The court's crossing distance sets the fun ceiling, so court width is a tunable 
 - Tier progression designed. Three tiers (tunable); hits-per-climb falls out of base increment and per-tier `max_range`.
 - Reset behaviour defined. Miss to Tier 0 floor. Tier completion to next tier floor. Final consolidation window ends on a miss only.
 - Existing-item interactions documented. Court Lines and Training Ball re-expressed against the tier stack; Wrist Brace unchanged; Cadence deferred to SH-449 / SH-59.
-- Narrative framing and reward ladder live in [20a Ball Speed Tier Progression](01-Prototype-20a-Ball-Speed-Tier-Progression).
+- Narrative framing and reward ladder live in [20a Ball Speed Tier Progression](Ball-Tier-Progression).

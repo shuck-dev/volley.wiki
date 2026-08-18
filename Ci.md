@@ -1,0 +1,8 @@
+The build and delivery pipeline. How assets get to the game, and how the game gets to a player.
+
+| Doc | What it covers |
+|---|---|
+| [Asset Versioning](Ci-Asset-Versioning) | Where binary assets live and how they are split between required and opt in. |
+| [LFS Proxy](Ci-Lfs-Proxy) | The Cloudflare Worker fronting R2, the auth model, and the preview and release split. |
+| [Web Export](Spikes-Web-Export-Threading) | The threaded web build. |
+| [Settings](Ci-Settings) | The settings autoload and screen. |

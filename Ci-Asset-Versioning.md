@@ -50,7 +50,7 @@ The size gate blocks large binaries from plain git history, regardless of backen
 
 Commit the per-asset `.import` sidecars, ignore `.godot/imported/` (the binary cache). The size gate
 excludes `.import` files from its threshold. Import-settings detail lives in
-[art/tech-pipeline.md](Art-Tech-Pipeline#import), the home for import behaviour.
+[art/tech-pipeline.md](Process-Art-Tech-Pipeline#import), the home for import behaviour.
 
 ## Infra
 

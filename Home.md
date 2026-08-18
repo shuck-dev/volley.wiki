@@ -2,57 +2,62 @@ Volley! is a desktop idle game shaped like a tennis rally. The ball goes back an
 
 Underneath the loop sits a story the player meets gradually. Cracks accumulate. The second layer earns its weight by the time the player can read it. What the rally already gave stays earned. The game holds for both readers: someone who only wants the rally running while they work, and someone who notices the names, the digits in the count, the weight a pong-shaped game has not asked for.
 
-These folders hold the project's design specs, organised by discipline.
+## Contributing
 
-## Where to start
+[CONTRIBUTING.md](https://github.com/shuck-dev/volley/blob/main/CONTRIBUTING.md) is the front door: picking up a ticket, running the project, opening a PR, signing off. Read that first, then come back here for the thing you are working on.
 
-If you are an **artist** picking up a brief, read [Art / Bible](Art-Bible) first.
+## How these docs work
 
-If you are an **engineer** new to the codebase, read [North Star](North-Star) and the active phase folder ([01-prototype/](01-Prototype)).
+One page per thing. If you want to know how the ball works, read [Ball](Ball). If you want to know who Zach is, read [Shopkeeper](Characters-Shopkeeper).
 
-If you are working on the game's **fiction**, read [Narrative](Narrative).
+Each page runs from the outside in: what the thing is in the fiction, then how it is designed to play, then how it is built. Read as far down as you need and stop.
 
-If you are one of **Josh's collaborators** looking for the settled design on a specific point, the discipline folder is the answer.
+**These docs describe the game that exists.** Construction is what is built, so Construction is what is written down. Acts past it are not documented until they are real, and a feature nobody has built does not get a page. When something is cut from the game it is cut from here too.
 
-If you are an **open-source visitor**, [The Case for Open Development](Research-the-Case-for-Open-Development) is the project's published essay on why the work is in the open. [CONTRIBUTING.md](https://github.com/Shuck-Games/volley/blob/main/CONTRIBUTING.md) at the repo root is the practical entry point.
+## The game
 
-## How the docs are organised
-
-Two kinds of folder.
-
-**Discipline folders** hold settled work, owned by the people who do that discipline. `art/`, `narrative/`, `tech-art/`, `process/`, `research/`, `characters/`, `concept/`. When something here changes, the next brief and the next ticket pick the change up.
-
-**Phase folders** hold drafts and decisions tied to a stage of the game's life. `01-prototype/`, `03-beta/`, `04-content/`. Work starts in the active phase folder, gets argued through, and settles into the relevant discipline folder when it earns its place in discipline.
-
-**Phase folders are not settled design.** If a phase-folder doc still reads as settled design, that is a signal to promote it into the matching discipline folder.
-
-The two-folder layout is the navigation: discipline tells you *what kind of doc*, phase tells you *what era it speaks to*.
-
-## Discipline
-
-| Folder | What lives here |
+| Page | What it covers |
 |---|---|
-| [Art](Art) | The visual design and the rendering pipeline. |
-| [Audio](Audio) | The score, the engine seam, the sound design. |
-| [Narrative](Narrative) | The working arc, soul as a mechanic in fiction, the times. |
-| [Characters](Characters) | Profiles for the people in the protagonist's life. |
-| [Concept](Concept) | Per-mechanic and per-mechanic-set design specs. |
-| [Effect System](Effect-System-README) | The unified modifier framework: data-not-code, all sources, stat resolution, signal contract. |
-| [Tech-art](Tech-Art) | The seam between art and engine. |
-| [Process](Process) | How the team writes, files, dispatches, runs the work. |
-| [Research](Research) | Public essay, internal plans, references, structural studies. |
+| [Ball](Ball) | The ball, its lifecycle, the roster, speed tiers, physics. |
+| [Soul](Soul) | The currency. Gathering it, consolidating it, spending it. |
+| [Item](Item) | What an item is, how items are authored, how they move. |
+| [Shop](Shop) | Zach's stall. Buying balls, restocking. |
+| [Kit](Kit) | The staging area for balls not in play. |
+| [Court](Court) | The play surface, its bounds, the miss. |
+| [Venue](Venue) | The place it all sits in. |
+| [Partner](Partner) | The rally partner and the AI behind them. |
+| [Save](Save) | The save format and how it versions. |
+| [Idle](Idle) | Play that continues without the player. |
+| [Story](Story) | Construction, as it stands. |
 
-## Phase
+## The Cast
 
-| Phase | Folder | What lives here now |
-|---|---|---|
-| Prototype | [01-prototype/](01-Prototype) | The public itch.io demo. Active drafts that have not yet matured into discipline design. |
-| Beta | [03-beta/](03-Beta) | Reconstruction, the cliff and the gate, and the postgame playable end-to-end. |
-| Content Updates | [04-content/](04-Content) | Supplementary content past the main arc. |
-
-## Top-level
-
-| Doc | Purpose |
+| Page | Who |
 |---|---|
-| [North Star](North-Star) | What the game is, who it's for, what it asks of the player. |
+| [Characters](Characters) | The cast, at a glance. |
+| [Protagonist](Characters-Protagonist) | The person at the centre, and the racquet in their hand. |
+| [Shopkeeper](Characters-Shopkeeper) | Zach. |
+| [Tinkerer](Characters-Tinkerer) | Stephanie. |
+| [Martha](Characters-Martha) | The first partner. |
+| [Fern](Characters-Fern) | The champion. |
+| [Partners](Characters-Partners) | The lineage rule and the wider cast. |
+
+## Process
+
+How the work gets made, from the ticket through to the build.
+
+| Page | What it covers |
+|---|---|
+| [Process](Process) | How the team writes, files, and runs the work. |
+| [Art](Process-Art) | The visual design, the pipeline, the references. |
+| [Audio](Process-Audio) | The score, the sound design, the engine seam. |
+| [Continuous integration](Ci) | Assets, the LFS proxy, exports. |
+
+## Reference
+
+| Page | What it covers |
+|---|---|
+| [Spikes](Spikes) | Decision records. Why a thing is the way it is. |
+| [Research](Research) | The public essay, plans, references, studies. |
+| [North Star](North-Star) | What the game is, who it is for, what it asks of the player. |
 | [Roadmap](Roadmap) | The five phases at a glance. |

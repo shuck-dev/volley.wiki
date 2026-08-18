@@ -13,7 +13,7 @@ Soul is the pre-break currency the players gather and spend.
 - The final consolidation range is a property of the ball: a stronger ball gets a taller window. The very top of the range is capped by the world's hardest speed, the hard physics limit; nothing exceeds that.
 - A miss anywhere below the final consolidation window resets the climb to the first tier.
 
-The tier count and band speeds are tuning, not fixed (start at three tiers); see [Ball Speed Tiers](01-Prototype-20-Ball-Speed-Tiers) and [Tier Progression](01-Prototype-20a-Ball-Speed-Tier-Progression).
+The tier count and band speeds are tuning, not fixed (start at three tiers); see [Ball Speed Tiers](Ball-Speed-Tiers) and [Tier Progression](Ball-Tier-Progression).
 
 ## Levitation
 

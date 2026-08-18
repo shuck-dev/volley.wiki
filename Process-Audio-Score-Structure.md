@@ -1,6 +1,6 @@
 How the bible's two voices live in the music: the themes and how they meet across the arc.
 
-The arc itself sits in [`../narrative/outline.md`](Narrative-Outline) and [`../art/bible.md`](Art-Bible). This document maps the score onto the same beats those bibles use, so the music tracks the picture and the prose without inventing its own structure. Like the [bible](Audio-Bible), this is the team's opening position; the per-beat shapes are the composer's.
+The arc itself sits in [Story](Story) and [the art bible](Process-Art-Bible). This document maps the score onto the same beats those bibles use, so the music tracks the picture and the prose without inventing its own structure. Like the [bible](Process-Audio-Bible), this is the team's opening position; the per-beat shapes are the composer's.
 
 ## Two themes
 
@@ -32,4 +32,4 @@ Not stingers tied to gameplay events. Not a victory cue every round. Not a separ
 
 ## Owners
 
-The composer holds the themes. The engine team holds the seam between composition and runtime ([Tech Pipeline](Audio-Tech-Pipeline)). Sound design ([Sound Design](Audio-Sound-Design)) is a separate discipline; its work is not the leitmotifs.
+The composer holds the themes. The engine team holds the seam between composition and runtime ([Tech Pipeline](Process-Audio-Tech-Pipeline)). Sound design ([Sound Design](Process-Audio-Sound-Design)) is a separate discipline; its work is not the leitmotifs.

@@ -1,4 +1,4 @@
-Implementation spec for the post-bounce direction computed when the ball strikes a paddle. Court-bound mechanics live in [`01-court-control.md`](01-Prototype-Tech-01-Court-Control); ball state transitions live in [`02-ball-lifecycle.md`](01-Prototype-Tech-02-Ball-Lifecycle).
+Implementation spec for the post-bounce direction computed when the ball strikes a paddle. Court-bound mechanics live in [`01-court-control.md`](Court); ball state transitions live in [`02-ball-lifecycle.md`](Ball).
 
 ## Player goal
 
@@ -6,7 +6,7 @@ The paddle is a tool the player aims with. Where the ball touches the paddle dec
 
 ## Genre convention
 
-Volley's bounce replaces the incoming angle rather than reflecting it. That's the natural shape for the genre; preserving the incoming angle is the unnatural one. See [`designs/research/paddle-bounce.md`](Research-Paddle-Bounce) for the survey and citations.
+Volley's bounce replaces the incoming angle rather than reflecting it. That's the natural shape for the genre; preserving the incoming angle is the unnatural one. See [the paddle bounce survey](Research-Paddle-Bounce) for the survey and citations.
 
 ## Geometry
 

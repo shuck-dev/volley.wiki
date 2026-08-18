@@ -1,4 +1,4 @@
-How Volley!'s visual direction becomes Godot. Partner document to the [Art Bible](Art-Bible): the bible says what the work feels like, this doc says how it gets built.
+How Volley!'s visual direction becomes Godot. Partner document to the [Art Bible](Process-Art-Bible): the bible says what the work feels like, this doc says how it gets built.
 
 This is a living spike. Colours, typography, and per-character notes still route through the bible. Pipeline structure is locked here so contributors can deliver art against it before the style guide lands in full.
 
@@ -155,7 +155,7 @@ This is tractable because characters occupy a narrow spatial range per venue: pa
 
 ### Character lighting
 
-Character lighting is authored into the sprite per venue. The dynamic light-state pipeline (authored states, `LightingZone`, `CharacterLighting`, runtime blend) is post-prototype scope and lives in [character-lighting.md](Art-Character-Lighting); the prototype ships a single painted base state per character per venue.
+Character lighting is authored into the sprite per venue. The dynamic light-state pipeline (authored states, `LightingZone`, `CharacterLighting`, runtime blend) is post-prototype scope and lives in [character-lighting.md](Process-Art-Character-Lighting); the prototype ships a single painted base state per character per venue.
 
 ### Runtime
 

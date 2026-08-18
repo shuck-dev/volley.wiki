@@ -4,13 +4,13 @@ This document fixes the grading contract: what the artist delivers, what the eng
 
 ## Why a grade lives in code
 
-Each Construction venue and Reality scene has its own colour register, locked per the design in [the world bible](Art-Bible) Section 3 and Section 15. Construction holds saturated colour and generous warm light; Reality pulls cooler, plainer, more atmospheric. Reconstruction is the arc between the two, not a third style; a Reconstruction scene renders in whichever style it sits inside.
+Each Construction venue and Reality scene has its own colour register, locked per the design in [the world bible](Process-Art-Bible) Section 3 and Section 15. Construction holds saturated colour and generous warm light; Reality pulls cooler, plainer, more atmospheric. Reconstruction is the arc between the two, not a third style; a Reconstruction scene renders in whichever style it sits inside.
 
 Authoring every sprite twice, once for each style, is the path the bible already takes for character renders and venue paintings where the style shift is felt. Repainting is right when the line-weight, edge treatment, and pigment selection have to change with the style. Grading is right when the same painted surface needs to read warmer here, cooler there, without the artist redoing the work. Most surfaces sit in the second category: a prop on the workshop bench, a stray ball at rest, a gear-rack item, the friend's stall. The grade carries those.
 
 ## Authoring contract
 
-The artist delivers neutral sprites against the rules already named in [the tech pipeline](Art-Tech-Pipeline): PNG, sRGB, 32-bit with alpha, no embedded profile, painted at the @2x density the pipeline calls for. Painted shadow and form lighting stay in the sprite; the grade does not replace them. The painting carries the light direction, the modelling, the weight; the grade shifts the colour temperature, the saturation, the contrast curve.
+The artist delivers neutral sprites against the rules already named in [the tech pipeline](Process-Art-Tech-Pipeline): PNG, sRGB, 32-bit with alpha, no embedded profile, painted at the @2x density the pipeline calls for. Painted shadow and form lighting stay in the sprite; the grade does not replace them. The painting carries the light direction, the modelling, the weight; the grade shifts the colour temperature, the saturation, the contrast curve.
 
 Per-character variation rides the grade rather than fighting it. A particular outfit colour is authored against the neutral baseline; the LUT modulates everything in the frame uniformly, so a character whose blue sits a notch warmer than the cast in Construction sits a notch warmer than the cast in Reality too. The relationship holds across styles because the grade is uniform.
 
@@ -46,8 +46,8 @@ A LUT is a uniform colour transform. It cannot do per-element colour swaps or se
 
 The grade also cannot recover what the painting establishes. A sprite painted with cool light cannot be made warm by a warm LUT; the painted shadows fight the grade and the result reads wrong. This is why the painting carries the form light and the grade carries only the style shift. The bible's note that runtime lighting cannot recover what the painting establishes applies to the grade too: paint first, grade second.
 
-The constructed-to-real shift inside a venue, where the same place is rendered in both styles, remains a repaint per [the tech pipeline](Art-Tech-Pipeline). The grade handles the per-style shift; the repaint handles the per-meaning shift. They are different jobs.
+The constructed-to-real shift inside a venue, where the same place is rendered in both styles, remains a repaint per [the tech pipeline](Process-Art-Tech-Pipeline). The grade handles the per-style shift; the repaint handles the per-meaning shift. They are different jobs.
 
 ---
 
-For broader tech context the artist works against, see [the artist tech context](01-Prototype-Artist-Tech-Context). For the asset delivery pipeline the LUT slots into, see [the tech pipeline](Art-Tech-Pipeline). For the per-style colour design the grades implement, see [the world bible](Art-Bible) Section 3 and Section 15.
+For broader tech context the artist works against, see [the artist tech context](Process-Art-Tech-Context). For the asset delivery pipeline the LUT slots into, see [the tech pipeline](Process-Art-Tech-Pipeline). For the per-style colour design the grades implement, see [the world bible](Process-Art-Bible) Section 3 and Section 15.
