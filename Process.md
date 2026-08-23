@@ -14,6 +14,7 @@ How the work gets made: writing it down, filing it, building it, and the craft d
 | [Flow Shapes](Process-Flow-Shapes) | Bug / spike / feature flow shapes. |
 | [Refactoring](Process-Refactoring) | Refactor as you go: cleaning the shape your change touches. |
 | [Code Style](Process-Code-Style) | Inline comments explain why; `##` doc-comments describe the public API. |
+| [Godot Known Issues](Process-Godot-Known-Issues) | Engine bugs we work around, and why the workarounds must not be deleted. |
 | [Project Management](Process-Project-Management) | How projects get sized, split, and retired. |
 | [Rituals Calendar](Process-Rituals-Calendar) | The recurring beats: cycles and their Mondays. |
 | [Shuck Month](Process-Shuck-Month) | The cycle and month rhythm. |
