@@ -9,6 +9,7 @@ How the work gets made: writing it down, filing it, building it, and the craft d
 | Doc | Purpose |
 |---|---|
 | [Ticket Writing](Process-Ticket-Writing) | How issues get written so a stranger can pick them up cold. |
+| [Design Docs](Process-Design-Docs) | Prototype first: a design doc is an idea and its questions, not a spec. |
 | [Labels](Process-Labels) | The label taxonomy. |
 | [Projects and Cycles](Process-Projects-and-Cycles) | The two Linear nouns that organise work, and how they relate. |
 | [Flow Shapes](Process-Flow-Shapes) | Bug / spike / feature flow shapes. |
