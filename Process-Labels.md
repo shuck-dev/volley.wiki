@@ -4,13 +4,13 @@ Every ticket carries one intent label that names its discipline. Labels drive ti
 
 The label set is trimmed to the intents in real use. Each discipline group still exists in Linear; several now hold a single leaf or none.
 
-| Discipline   | Labels                       |
-| ------------ | ---------------------------- |
-| **tech**     | `spike`, `feature`, `bug`    |
-| **art**      | `concept`, `asset`           |
-| **audio**    | `sfx`                        |
-| **writing**  | `narrative`                  |
-| **design**   | `spec`                       |
+| Discipline  | Labels                                |
+| ----------- | ------------------------------------- |
+| **tech**    | `spike`, `feature`, `bug`, `refactor` |
+| **art**     | `concept`, `asset`                    |
+| **audio**   | `sfx`                                 |
+| **writing** | `narrative`                           |
+| **design**  | `spec`                                |
 
 Pick the label whose discipline and intent best match the work.
 
@@ -23,6 +23,7 @@ Pick the label whose discipline and intent best match the work.
 - **`spike`**: explore a technical unknown to inform an implementation choice. Timeboxed investigation producing a written recommendation.
 - **`feature`**: build new capability into the game.
 - **`bug`**: restore intended behaviour where the system has drifted.
+- **`refactor`**: improve the shape of existing code without changing what the player gets.
 
 ### Art
 
@@ -75,6 +76,7 @@ Examples:
 
 - `feature/123-timeout-and-equip`
 - `bug/124-ball-stuck-on-serve`
+- `refactor/128-one-ball-price`
 - `asset/125-main-character-walk-cycle`
 - `spike/126-cross-window-drag-drop`
 - `spec/127-serve-window-shape`
