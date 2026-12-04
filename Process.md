@@ -14,7 +14,8 @@ How the work gets made: writing it down, filing it, building it, and the craft d
 | [Projects and Cycles](Process-Projects-and-Cycles) | The two Linear nouns that organise work, and how they relate. |
 | [Flow Shapes](Process-Flow-Shapes) | Bug / spike / feature flow shapes. |
 | [Refactoring](Process-Refactoring) | Refactor as you go: cleaning the shape your change touches. |
-| [Code Style](Process-Code-Style) | Inline comments explain why; `##` doc-comments describe the public API. |
+| [Code Style](CODE_STYLE) | How code reads: naming, comments and docstrings, blank lines. |
+| [Best Practices](BEST_PRACTICES) | How code is built: tunables, exports, no singleton groups. |
 | [Godot Known Issues](Process-Godot-Known-Issues) | Engine bugs we work around, and why the workarounds must not be deleted. |
 | [Project Management](Process-Project-Management) | How projects get sized, split, and retired. |
 | [Rituals Calendar](Process-Rituals-Calendar) | The recurring beats: cycles and their Mondays. |
