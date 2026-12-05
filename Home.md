@@ -24,6 +24,7 @@ Each page runs from the outside in: what the thing is in the fiction, then how i
 | [Shop](Shop) | Zach's stall. Buying balls, restocking. |
 | [Kit](Kit) | The staging area for balls not in play. |
 | [Court](Court) | The play surface, its bounds, the miss. |
+| [Math](Math) | The mathematical ideas the game's feel rests on, explained from scratch. |
 | [Venue](Venue) | The place it all sits in. |
 | [Partner](Partner) | The rally partner and the AI behind them. |
 | [Save](Save) | The save format and how it versions. |
