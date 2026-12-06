@@ -5,6 +5,7 @@ A spike is reference work: it stands on its own and is read on its own terms. Pa
 | Spike | The question |
 |---|---|
 | [Player Upgrades](Spikes-Player-Upgrades) | Being prototyped: how the player spends soul to get better at the rally. |
+| [Automation Loop](Spikes-Automation-Loop) | Being prototyped: how the player hands the serve and the fetch over to the court. |
 | [Ball State Ownership](Spikes-Ball-State-Ownership) | Who owns a ball's placement, and what the ball's own state machine is left holding. |
 | [Equip Loop Regime](Spikes-Equip-Loop-Regime) | What happens when an item is released somewhere that is not a container. The home and loose model. |
 | [Paddle Animation Collision](Spikes-Paddle-Animation-Collision) | Whether animation drives collision. One fixed collider, the sprite animates over it. |
