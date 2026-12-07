@@ -1,9 +1,10 @@
-A spike records what was thought and chosen on its date, and keeps that text as written. It may no longer match the game. For what holds now, read the wiki page on the subject.
+A spike records what was thought and chosen on its date, and keeps that text as written. It may no longer match the game. For what is true now, read the wiki page on the subject.
 
 A spike stands on its own and is read on its own terms. Pages in the main wiki state their settled design without pointing here, so nothing in the wiki depends on reading a spike first. Come here to see why a thing came to be the way it is.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Spike | The question |
-|---|---|---|
+|:---:|---|---|
+| 2026-12-07 | [Post-Session Earning](Spikes-2026-12-07-Post-Session-Earning) | How autoplay would earn between sessions, and what capped it. |
 | 2026-12-06 | [Automation Loop](Spikes-2026-12-06-Automation-Loop) | How the player would hand the serve and the fetch over to the court. |
 | 2026-11-29 | [Player Upgrades](Spikes-2026-11-29-Player-Upgrades) | How the player would spend soul to get better at the rally. |
 | 2026-06-22 | [Racket Position Per State](Spikes-2026-06-22-Racket-Position-Per-State) | Where the racket sat during the low swing. |
