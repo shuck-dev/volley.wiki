@@ -28,7 +28,6 @@ Each page runs from the outside in: what the thing is in the fiction, then how i
 | [Venue](Venue) | The place it all sits in. |
 | [Partner](Partner) | The rally partner and the AI behind them. |
 | [Save](Save) | The save format and how it versions. |
-| [Idle](Idle) | Play that continues without the player. |
 | [Story](Story) | Construction, as it stands. |
 
 ## The Cast

@@ -20,7 +20,7 @@ The character scene exposes one `Area2D` named `CharacterDropTarget` covering th
 
 The `position` and `scale_factor` arguments are unused for character drops (the `Area2D` already filters by overlap), kept for signature parity.
 
-When `can_accept` returns false, the character's body acts as a wall to the held token: the home-and-loose collision-projection regime in [`../22-equip-loop-regime.md`](01-Prototype-22-Equip-Loop-Regime) holds the token on the cursor, retries projection, and finally cancels back to source.
+When `can_accept` returns false, the character's body acts as a wall to the held token: the home-and-loose collision-projection regime in [`../22-equip-loop-regime.md`](Spikes-2026-04-27-Equip-Loop-Regime) holds the token on the cursor, retries projection, and finally cancels back to source.
 
 Capacity refusal is signalled by `ItemManager.equip_refused`, not by the drop target. The character scene (or any future animation listener) connects to `ItemManager`; the drop target stays silent. Other rejections (wrong role, wrong window) emit nothing; the held token already communicates the projection failure.
 
@@ -44,7 +44,7 @@ func unequip(item_key: String) -> bool:
     return deactivate(item_key)
 ```
 
-`activate` and `deactivate` stay as the universal placement / effect-registration primitive (per [`effect-system`](Effect-System-README)). Ball-role items continue calling `activate` directly. Equipment goes through `equip` / `unequip` so capacity is checked on the way in.
+`activate` and `deactivate` stay as the universal placement / effect-registration primitive (per [`effect-system`](Spikes-2026-04-01-Effect-System-Overview)). Ball-role items continue calling `activate` directly. Equipment goes through `equip` / `unequip` so capacity is checked on the way in.
 
 `equip_refused(item_key, reason: StringName)` signal: `reason` is currently `&"capacity_exceeded"` (the sole case). Listeners switch on it. New `reason` values land here as the model grows.
 

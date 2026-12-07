@@ -1,4 +1,4 @@
-Per-item effect definitions, level tables, and cost/scaling for the prototype item set. Designs live in [`../design/items.md`](01-Prototype-Design-Items) (the causality and stat items) and [`../design/starter-items.md`](01-Prototype-Design-Starter-Items) (the starter items).
+Per-item effect definitions, level tables, and cost/scaling for the prototype item set. Designs live in [`../design/items.md`](Design-Items) (the causality and stat items) and [`../design/starter-items.md`](Design-Starter-Items) (the starter items).
 
 Cost formula: `cost = base_cost * scaling ^ current_level`. Level 1 cost is `base_cost`. Starter-item cost and scaling are TBD.
 
@@ -92,7 +92,7 @@ Effect 1
 
 Base cost: 150 friendship
 
-The `expand_kit_slots` outcome is deprecated under the role model in [`06-roles.md`](01-Prototype-Tech-06-Roles); kit-slot enforcement for Spare is tracked in Linear (Kit slot enforcement).
+The `expand_kit_slots` outcome is deprecated under the role model in [`06-roles.md`](Spikes-2026-04-16-Item-Roles); kit-slot enforcement for Spare is tracked in Linear (Kit slot enforcement).
 
 ---
 

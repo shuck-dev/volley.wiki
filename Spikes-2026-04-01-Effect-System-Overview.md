@@ -152,5 +152,5 @@ Items and their effects are `.tres` resource files. Authored in data, loaded at 
 
 ## Further reading
 
-- [reference.md](Effect-System-Reference): trigger, outcome, and condition types; stat key register; which are live and which are prototype ideas
-- [runtime.md](Effect-System-Runtime): event-to-outcome flow, stat resolution order, oscillation model, delayed effects
+- [reference.md](Spikes-2026-04-01-Effect-System-Reference): trigger, outcome, and condition types; stat key register; which are live and which are prototype ideas
+- [runtime.md](Spikes-2026-04-01-Effect-System-Runtime): event-to-outcome flow, stat resolution order, oscillation model, delayed effects

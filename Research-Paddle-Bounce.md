@@ -1,4 +1,4 @@
-How paddle-and-ball games actually compute the post-bounce direction. Background reading for `01-prototype/tech/03-paddle-bounce.md`.
+How paddle-and-ball games actually compute the post-bounce direction.
 
 ## Summary
 

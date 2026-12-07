@@ -2,7 +2,7 @@
 
 Every effect is exactly three parts: a trigger, zero or more conditions, and one or more outcomes.
 
-**Trigger.** When the effect fires. `on_miss`, `on_hit`, `always`, `on_consolidation`, and others. See [reference.md](Effect-System-Reference) for the full list.
+**Trigger.** When the effect fires. `on_miss`, `on_hit`, `always`, `on_consolidation`, and others. See [reference.md](Spikes-2026-04-01-Effect-System-Reference) for the full list.
 
 **Conditions.** Optional gates that must pass before outcomes execute. A condition is a test on game state, degradation, or timing. All conditions must pass; failure cancels the effect for that event.
 

@@ -1,4 +1,4 @@
-As-built record for the prototype implementation (SH-41, SH-43). This document covers what was built and where it lives. The design authority is [`designs/effect-system/README.md`](Effect-System-README).
+As-built record for the prototype implementation (SH-41, SH-43). This document covers what was built and where it lives. The design authority is [`designs/effect-system/README.md`](Spikes-2026-04-01-Effect-System-Overview).
 
 ---
 
