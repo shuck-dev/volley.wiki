@@ -126,7 +126,7 @@ On resume, each system advances by `min(elapsed, offline_cap_seconds)`. Defined 
 
 ---
 
-## Rough ticket outline
+## Rough issue outline
 
 Not filing yet.
 
