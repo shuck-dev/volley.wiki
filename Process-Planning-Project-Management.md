@@ -1,4 +1,4 @@
-How Shuck shapes, sizes, splits, names, and orders Linear projects. Issue-level guidance lives in [`issue-writing.md`](Process-Issue-Writing); project management covers the layer above.
+How Shuck shapes, sizes, splits, names, and orders Linear projects. Issue-level guidance lives in [`issue-writing.md`](Process-Planning-Issue-Writing); project management covers the layer above.
 
 ## What a project holds
 
