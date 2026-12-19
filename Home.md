@@ -50,7 +50,7 @@ How the work gets made, from the issue through to the build.
 |---|---|
 | [Process](Process) | How the team writes, files, and runs the work. |
 | [Art](Process-Art) | The visual design, the pipeline, the references. |
-| [Audio](Process-Audio) | The score, the sound design, the engine seam. |
+| [Audio](Process-Audio) | The score, sound mixing, the engine seam. |
 | [Continuous integration](Ci) | Assets, the LFS proxy, exports. |
 
 ## Reference

@@ -3,7 +3,7 @@ How the work gets made: writing it down, filing it, building it, and the craft d
 | Area | What lives there |
 |---|---|
 | [Art](Process-Art) | The visual direction, the pipeline, the references. |
-| [Audio](Process-Audio) | The score, the sound design, the engine seam. |
+| [Audio](Process-Audio) | The score, sound mixing, the engine seam. |
 | [Continuous integration](Ci) | Assets, the LFS proxy, exports. |
 
 | Doc | Purpose |
