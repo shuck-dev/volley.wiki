@@ -48,9 +48,9 @@ How the work gets made, from the issue through to the build.
 
 | Page | What it covers |
 |---|---|
-| [Process](Process) | How the team writes, files, and runs the work. |
+| [Process](Process) | How the work gets written, filed, and run. |
 | [Art](Process-Art) | The visual design, the pipeline, the references. |
-| [Audio](Process-Audio) | The score, sound mixing, the engine seam. |
+| [Audio](Process-Audio) | The score, sound mixing, how the score plays in Godot. |
 | [Continuous integration](Ci) | Assets, the LFS proxy, exports. |
 
 ## Reference

@@ -1,9 +1,9 @@
-How the work gets made: writing it down, filing it, building it, and the craft disciplines that feed it.
+How the work gets made: writing it down, filing it, building it, and the art and audio work that feeds it.
 
 | Area | What lives there |
 |---|---|
 | [Art](Process-Art) | The visual direction, the pipeline, the references. |
-| [Audio](Process-Audio) | The score, sound mixing, the engine seam. |
+| [Audio](Process-Audio) | The score, sound mixing, how the score plays in Godot. |
 | [Continuous integration](Ci) | Assets, the LFS proxy, exports. |
 
 | Doc | Purpose |

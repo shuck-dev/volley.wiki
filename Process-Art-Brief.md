@@ -1,4 +1,4 @@
-*See also: `../art/bible.md` for the world's texture and `artist-tech-context.md` for how the engine paints what you draw.*
+*See also: the [art bible](Process-Art-Bible) for the world's texture and the [tech context](Process-Art-Tech-Context) for how the engine paints what you draw.*
 
 ---
 
