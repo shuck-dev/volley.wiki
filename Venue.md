@@ -83,7 +83,7 @@ Persisted. Each character has a key (`&"friend"`, `&"tinkerer"`).
 |---|---|---|
 | Friend | First friendship threshold, or scripted early beat | The shop |
 | Tinkerer | Later friendship threshold or post-friend beat | The workshop |
-| Partners | Existing partner track (see `11-first-partner-unlock.md`) | Themselves |
+| Partners | Existing partner track (see [Partner](Partner)) | Themselves |
 
 On unlock: arrival animation plays once, the area becomes visible, future loads start with the character already present.
 

@@ -39,9 +39,11 @@ A spike stands on its own and is read on its own terms. Pages in the main wiki s
 | 2026-04-16 | [Fixtures](Spikes-2026-04-16-Fixtures) | How a court item spawned and freed its physical prop as it moved. |
 | 2026-04-16 | [Balls on the Court](Spikes-2026-04-16-Balls-on-Court) | How permanent and temporary balls arrived on the court. |
 | 2026-04-12 | [Partner Upgrade Strategy](Spikes-2026-04-12-Partner-Upgrade-Strategy) | How partners would scale with the player so none becomes a bottleneck or obsolete. |
+| 2026-04-12 | [Partner AI](Spikes-2026-04-12-Partner-Ai) | How autoplay and the partner would share one controller, and how each would miss. |
 | 2026-04-12 | [Minified Paddle](Spikes-2026-04-12-Minified-Paddle) | How small the paddle could get, and what the player would see at its smallest. |
 | 2026-04-08 | [Shop Drag and Drop](Spikes-2026-04-08-Shop-Drag-Drop) | How the player would move items from the friend's things into a box to take them. |
 | 2026-04-08 | [Progression Manager](Spikes-2026-04-08-Progression-Manager) | How milestone checks would gather into one system that unlocks features as conditions are met. |
+| 2026-04-06 | [First Partner Unlock](Spikes-2026-04-06-First-Partner-Unlock) | How the player would recruit Martha as the first partner, and what her barks would say before and after the break. |
 | 2026-04-06 | [Milestones](Spikes-2026-04-06-Milestones) | How the protagonist would move through competition classes by qualifying and dueling. |
 | 2026-04-06 | [The Break Scene](Spikes-2026-04-06-Break-Scene) | What the player would walk through between pre-break and post-break. |
 | 2026-04-06 | [Bark System](Spikes-2026-04-06-Bark-System) | Whether partners should surface short unprompted lines during play. Left deferred. |
